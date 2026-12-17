@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Management | Leadership Team — Aykon Biosciences</title>
+  <meta name="description" content="Meet the directors and founders guiding Aykon Biosciences Pvt. Ltd. across sterile manufacturing, regulatory affairs, infrastructure, and finance." />
+  <link rel="icon" type="image/png" href="assets/brand/aykon-new-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <section style="padding-top: 18px;">
+      <div class="container">
+        <div class="page-hero-card story-hero-clear">
+          <img src="assets/facility-and-events/management-banner.jpg?v=hd2" alt="Aykon Biosciences executive directors and technical leadership reviewing sterile quality dossiers" class="page-hero-bg" />
+          <div class="cutout-tr">
+            <span style="font-size:13px; font-weight:700; color:var(--color-heading); padding:6px 14px; background:var(--color-orange-50); border:1px solid var(--color-orange-300); border-radius:100px;">50+ Years Combined Experience</span>
+          </div>
+          <div>
+            <div class="crumb-pill"><a href="index.html">Home</a> / Management</div>
+            <h1>Leadership &amp; <span class="fw-light">Board of</span> Directors.</h1>
+            <p>Guided by pharmaceutical scientists, civil engineering leaders, and export regulatory affairs specialists.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Board of Directors -->
+    <section class="section-space">
+      <div class="container">
+        <div class="section-kicker-bar"><span class="section-kicker">Executive Leadership</span></div>
+        <div class="section-head-split">
+          <h2>Experienced Hands <span class="text-accent">Leading</span> Sterile Quality.</h2>
+          <p>Direct accountability across plant infrastructure, sterile production, global regulatory compliance, and finance.</p>
+        </div>
+
+        <div class="management-directors-grid" id="managementGrid"></div>
+      </div>
+    </section>
+
+    <!-- Team Showcase -->
+    <section class="section-space">
+      <div class="container">
+        <div class="highlight-carousel">
+          <div class="highlight-photo">
+            <img src="assets/facility-and-events/12.webp" alt="Aykon Biosciences leadership and operations team" style="object-position: center 22%;" />
+          </div>
+          <div>
+            <div class="section-kicker" style="display:block; margin-bottom:10px;">Our Workforce</div>
+            <h4 style="font-size:clamp(1.5rem, 2.3vw, 2rem); line-height:1.25; margin-bottom:14px;">
+              Built on Operational <span class="text-accent">&amp; Regulatory</span> Discipline.
+            </h4>
+            <p style="margin:0 0 24px;">
+              Dedicated Quality Assurance, Microbiological &amp; Chemical QC, F&amp;D, and Export Regulatory specialists collaborating at our Kathlal campus.
+            </p>
+            <a href="careers.html" class="pill-btn pill-btn-grad">Explore Career Opportunities &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterMount"></div>
+
+  <!-- Executive Director Profile Modal -->
+  <div class="modal-backdrop" id="directorDetailModal" onclick="if(event.target===this) window.aykonCloseDirectorModal()">
+    <div class="partner-modal-dialog director-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="directorModalName">
+      <div class="partner-modal-header">
+        <span class="director-role-badge" id="directorModalRole" style="margin:0;">Director</span>
+        <button type="button" class="circle-btn" onclick="window.aykonCloseDirectorModal()" aria-label="Close">&times;</button>
+      </div>
+      <div id="directorModalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/site-data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const list = window.AYKON_DATA.management || [];
+      const companySocial = window.AYKON_DATA.company?.social || {};
+      const grid = document.getElementById("managementGrid");
+      const modal = document.getElementById("directorDetailModal");
+      const roleEl = document.getElementById("directorModalRole");
+      const bodyEl = document.getElementById("directorModalBody");
+
+      grid.innerHTML = list.map((m, idx) => `
+        <article class="director-card director-card-interactive" role="button" tabindex="0" data-dir-idx="${idx}" aria-label="View profile of ${m.name}">
+          <div class="director-portrait-stage">
+            <div class="director-portrait-frame">
+              <img src="${m.img}" alt="${m.name}" />
+            </div>
+          </div>
+          <div class="director-card-body">
+            <h5>${m.name}</h5>
+            <span class="director-role-badge">${m.role}</span>
+          </div>
+        </article>
+      `).join("");
+
+      function openDirectorModal(idx) {
+        const m = list[idx];
+        if (!m || !modal || !bodyEl) return;
+        if (roleEl) roleEl.textContent = m.role;
+        const cleanTel = m.phone ? m.phone.replace(/\s+/g, "") : "";
+        const mailTo = m.email || window.AYKON_DATA.company?.emails?.general || "info@aykon.in";
+        const linkedinUrl = m.linkedin || companySocial.linkedin || "https://www.linkedin.com/company/102037933/";
+        const waUrl = cleanTel ? `https://wa.me/${cleanTel.replace(/^\+/, "")}` : (companySocial.whatsapp || "https://wa.me/919978642229");
+
+        bodyEl.innerHTML = `
+          <div class="director-modal-grid">
+            <div class="director-modal-photo">
+              <img src="${m.img}" alt="${m.name}" />
+            </div>
+            <div class="director-modal-info">
+              <h3 id="directorModalName">${m.name}</h3>
+              <div class="director-modal-qual">${m.qualification || ""}</div>
+              <p class="director-modal-bio">${m.bio || ""}</p>
+              <div class="director-modal-actions">
+                <div class="director-modal-socials">
+                  <a href="${linkedinUrl}" target="_blank" rel="noopener noreferrer" class="director-social-icon" aria-label="LinkedIn" title="LinkedIn">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                  </a>
+                  <a href="mailto:${mailTo}" class="director-social-icon" aria-label="Email ${m.name}" title="${mailTo}">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </a>
+                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="director-social-icon" aria-label="WhatsApp" title="WhatsApp">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  </a>
+                </div>
+                ${m.phone ? `<a href="tel:${cleanTel}" class="director-modal-phone-btn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>${m.phone}</span>
+                </a>` : ""}
+              </div>
+            </div>
+          </div>
+        `;
+        modal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      window.aykonCloseDirectorModal = function () {
+        if (!modal) return;
+        modal.classList.remove("open");
+        document.body.style.overflow = "";
+      };
+
+      grid.addEventListener("click", (e) => {
+        const card = e.target.closest("[data-dir-idx]");
+        if (card) openDirectorModal(Number(card.dataset.dirIdx));
+      });
+      grid.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          const card = e.target.closest("[data-dir-idx]");
+          if (card) {
+            e.preventDefault();
+            openDirectorModal(Number(card.dataset.dirIdx));
+          }
+        }
+      });
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && modal && modal.classList.contains("open")) {
+          window.aykonCloseDirectorModal();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

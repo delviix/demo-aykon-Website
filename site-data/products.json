@@ -1,0 +1,1041 @@
+{
+  "summary": {
+    "ampoule_commercial_count_website": 118,
+    "ampoule_under_development_count": 4,
+    "pfs_commercial_count": 25,
+    "pfs_under_development_count": 15,
+    "note_on_website_vs_pdf": [
+      "Live website Ampoule table lists 118 items (includes Sr. 116 Phenylephrine Hydrochloride, 117 Piroxicam+Prednisolone+Hydroxocobalamin, 118 Diclofenac potassium+Betamethasone+B12), whereas Aykon-Biosciences-Pvt-Ltd-Product-List-Export-ampoule.pdf lists 116 items (and skips Sr. No. 28) plus Dosage, Export, Pharmacopoeia (BP/USP/IH), and Container Type columns.",
+      "Live website PFS table Sr. No. 12 has a copy-paste typo in Generic Name ('Iron deficiency Anemia' instead of 'Vitamin B1,B6 & B12 Injection'). The PFS PDF (Aykon-Biosciences-Pvt-Ltd-Product-List-Export-PFS.pdf) has the correct Generic Name plus Dosage, Export, Pharmacopoeia, and Container Type columns."
+    ]
+  },
+  "product_pdfs": [
+    "assets/pdfs/Aykon-Biosciences-Pvt-Ltd-Product-List-Export-ampoule.pdf",
+    "assets/pdfs/Aykon-Biosciences-Pvt-Ltd-Product-List-Export-PFS.pdf",
+    "assets/pdfs/Aykon-Brochure.pdf"
+  ],
+  "product_packshot_images": {
+    "ampoule": [
+      "assets/products/ampoule/ATROPINE-1.webp",
+      "assets/products/ampoule/AYDOXINE-1.webp",
+      "assets/products/ampoule/AYKLO-B12-1.webp",
+      "assets/products/ampoule/AYKORT-40-1.webp",
+      "assets/products/ampoule/AYTRON-1.webp",
+      "assets/products/ampoule/Ampoule-product.webp",
+      "assets/products/ampoule/Ampoule-slider.webp",
+      "assets/products/ampoule/BETACEN.webp",
+      "assets/products/ampoule/BROMHEXINE.webp",
+      "assets/products/ampoule/CIMETON-1.webp",
+      "assets/products/ampoule/CT-KON-1000-1.webp",
+      "assets/products/ampoule/CT-KON-500-1.webp",
+      "assets/products/ampoule/CYANOCEN-B12.webp",
+      "assets/products/ampoule/DELMENTON-1.webp",
+      "assets/products/ampoule/DICLOFENAC-SODIUM-BETAMETHASONE-SODIUM-VITAMIN-B12-INJECTION-1.webp",
+      "assets/products/ampoule/DOBUTAMINE.webp",
+      "assets/products/ampoule/DOLOKON-PLUS-1.webp",
+      "assets/products/ampoule/DOPAMINE-HYDRO.webp",
+      "assets/products/ampoule/HISTACEN.webp",
+      "assets/products/ampoule/IRON-SUCROSE-100.webp",
+      "assets/products/ampoule/KETOCEN.webp",
+      "assets/products/ampoule/METROKON-1.webp",
+      "assets/products/ampoule/NEFON-1.webp",
+      "assets/products/ampoule/PHENYLEPHRINE-50-INJECTION.webp",
+      "assets/products/ampoule/PHENYTOIN-SODIUM-INJECTION-1.webp",
+      "assets/products/ampoule/PHYTOMENADIONE-INJECTION.webp",
+      "assets/products/ampoule/PIROBLEND-1.webp",
+      "assets/products/ampoule/TEXAKON-1.webp",
+      "assets/products/ampoule/UROCEN-1.webp",
+      "assets/products/ampoule/VITACEN-1.webp",
+      "assets/products/ampoule/VITAKON-D2-1.webp",
+      "assets/products/ampoule/VITAKON-D3-1.webp"
+    ],
+    "pfs": [
+      "assets/products/pfs/AYNOX-40.webp",
+      "assets/products/pfs/AYVISC-PFS.webp",
+      "assets/products/pfs/COBAKON-AQ-PFS.webp",
+      "assets/products/pfs/HYLUKON.webp",
+      "assets/products/pfs/MERHOTREXATE-INJECTION-USP.webp",
+      "assets/products/pfs/Pre-filled-syringes-pfs.webp"
+    ]
+  },
+  "ampoule_commercial": [
+    {
+      "Sr. No.": "1",
+      "Generic Name": "Tramadol Hydrochloride Injection",
+      "Strength": "50 mg/ml",
+      "Category": "ANALGESIC"
+    },
+    {
+      "Sr. No.": "2",
+      "Generic Name": "Ketorolac Tromethamine Injection",
+      "Strength": "30 mg/ml",
+      "Category": "NSAIDS"
+    },
+    {
+      "Sr. No.": "3",
+      "Generic Name": "Norepinephrine Bitartrate Injection",
+      "Strength": "1 mg/ml",
+      "Category": "vasoconstrictor"
+    },
+    {
+      "Sr. No.": "4",
+      "Generic Name": "Nicardipine Hydrochloride Injection",
+      "Strength": "1 mg/ml",
+      "Category": "CALCIUM CHANNEL BLOCKERS"
+    },
+    {
+      "Sr. No.": "5",
+      "Generic Name": "Adenosine Injection USP",
+      "Strength": "3mg",
+      "Category": "Antiarrhythmic"
+    },
+    {
+      "Sr. No.": "6",
+      "Generic Name": "Sterilized Water For Injections",
+      "Strength": "\u2014",
+      "Category": ""
+    },
+    {
+      "Sr. No.": "7",
+      "Generic Name": "Sterilized Water For Injections",
+      "Strength": "\u2014",
+      "Category": ""
+    },
+    {
+      "Sr. No.": "8",
+      "Generic Name": "Potassium Chloride Injection",
+      "Strength": "4% v/v",
+      "Category": "ELECTROLYTE SUPPLEMENT"
+    },
+    {
+      "Sr. No.": "9",
+      "Generic Name": "Iron Sucrose Injection",
+      "Strength": "20 mg/ml",
+      "Category": "IRON DEFICIENCY ANEMIA"
+    },
+    {
+      "Sr. No.": "10",
+      "Generic Name": "Vitamin B Complex Injection",
+      "Strength": "\u2014",
+      "Category": "MULTIVITAMIN"
+    },
+    {
+      "Sr. No.": "11",
+      "Generic Name": "Quinine Dihydrochloride Injection",
+      "Strength": "200 mg/ml",
+      "Category": "ANTIMALARIALS"
+    },
+    {
+      "Sr. No.": "12",
+      "Generic Name": "Quinine Dihydrochloride Injection",
+      "Strength": "400 mg/ml",
+      "Category": "ANTIMALARIALS"
+    },
+    {
+      "Sr. No.": "13",
+      "Generic Name": "Nalbuphine Hydrochloride Injection",
+      "Strength": "10 mg/ml",
+      "Category": "OPIOID AGONIST-ANTAGONISTS"
+    },
+    {
+      "Sr. No.": "14",
+      "Generic Name": "Paracetamol Injection",
+      "Strength": "150 mg/ml",
+      "Category": "ANALGESIC AND ANTIPYRETIC"
+    },
+    {
+      "Sr. No.": "15",
+      "Generic Name": "Paracetamol & Lidocaine Injections",
+      "Strength": "375 mg/3ml",
+      "Category": "ANALGESIC AND ANTIPYRETIC"
+    },
+    {
+      "Sr. No.": "",
+      "Generic Name": "",
+      "Strength": "20 mg/3ml",
+      "Category": "ANALGESIC AND ANTIPYRETIC"
+    },
+    {
+      "Sr. No.": "16",
+      "Generic Name": "Hyoscine Butyl Bromide Injection",
+      "Strength": "20 mg/ml",
+      "Category": "CNS"
+    },
+    {
+      "Sr. No.": "17",
+      "Generic Name": "Citicoline Injection",
+      "Strength": "250 mg/ml",
+      "Category": "CNS"
+    },
+    {
+      "Sr. No.": "18",
+      "Generic Name": "Etamsylate Injection",
+      "Strength": "125 mg/ml",
+      "Category": "HEMOSTATIC AGENT"
+    },
+    {
+      "Sr. No.": "19",
+      "Generic Name": "Clindamycin Injection",
+      "Strength": "150 mg/ml",
+      "Category": "ANTIBIOTICS"
+    },
+    {
+      "Sr. No.": "20",
+      "Generic Name": "\u0391-\u0392 Arteether Injection",
+      "Strength": "75 mg/ml",
+      "Category": "ANTIMALARIALS"
+    },
+    {
+      "Sr. No.": "21",
+      "Generic Name": "Diclofenac Sodium Injection",
+      "Strength": "25 mg/ml",
+      "Category": "NSAIDS"
+    },
+    {
+      "Sr. No.": "22",
+      "Generic Name": "Dexamethasone Sodium Phosphate Injection",
+      "Strength": "8 mg / 2ml",
+      "Category": "CORTICOSTEROIDS"
+    },
+    {
+      "Sr. No.": "23",
+      "Generic Name": "Dexamethasone Sodium Phosphate Injection",
+      "Strength": "4 mg / ml",
+      "Category": "CORTICOSTEROIDS"
+    },
+    {
+      "Sr. No.": "24",
+      "Generic Name": "Atracurium Besylate Injection",
+      "Strength": "10 mg/ml",
+      "Category": "ANAESTHETICS"
+    },
+    {
+      "Sr. No.": "25",
+      "Generic Name": "Neostigmine Injection",
+      "Strength": "0.5 mg/ml",
+      "Category": "CHOLINESTERASE INHIBITOR"
+    },
+    {
+      "Sr. No.": "26",
+      "Generic Name": "Sterile Noradrenaline Concentrate",
+      "Strength": "1 mg/ml",
+      "Category": "SYMPATHOMIMETIC"
+    },
+    {
+      "Sr. No.": "27",
+      "Generic Name": "Ondansetron Injection",
+      "Strength": "2 mg/ml",
+      "Category": "ANTIEMETIC"
+    },
+    {
+      "Sr. No.": "28",
+      "Generic Name": "Dobutamine Injection",
+      "Strength": "50 mg/ml",
+      "Category": "CARDIOVASCULAR DRUGS"
+    },
+    {
+      "Sr. No.": "29",
+      "Generic Name": "Bupivacaine Heavy Injection",
+      "Strength": "5 mg/ml",
+      "Category": "ANAESTHETICS"
+    },
+    {
+      "Sr. No.": "30",
+      "Generic Name": "Triamicinolone Acetonide Injection",
+      "Strength": "40 mg/ml",
+      "Category": "GLUCOCORTICOID"
+    },
+    {
+      "Sr. No.": "31",
+      "Generic Name": "Metoclopramide Injection",
+      "Strength": "5 mg/ml",
+      "Category": "PROKINETIC AGENTS"
+    },
+    {
+      "Sr. No.": "32",
+      "Generic Name": "Phytomenadione Injection",
+      "Strength": "10 mg/ml",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "33",
+      "Generic Name": "Furosemide Injection",
+      "Strength": "10 mg/ml",
+      "Category": "DIURETIC"
+    },
+    {
+      "Sr. No.": "34",
+      "Generic Name": "Lidocaine Injection 2%",
+      "Strength": "21.3 mg/ml",
+      "Category": "ANAESTHETICS"
+    },
+    {
+      "Sr. No.": "35",
+      "Generic Name": "Ranitidine Injection",
+      "Strength": "25 mg/ml",
+      "Category": "ANTACID"
+    },
+    {
+      "Sr. No.": "36",
+      "Generic Name": "Granisetron Injection",
+      "Strength": "1 mg/ml",
+      "Category": "ANTIEMETIC"
+    },
+    {
+      "Sr. No.": "37",
+      "Generic Name": "Prednisolone Sodium Phosphate Injection",
+      "Strength": "30 mg/ml",
+      "Category": "CORTICOSTEROIDS"
+    },
+    {
+      "Sr. No.": "38",
+      "Generic Name": "Oxytocin Injection",
+      "Strength": "10 iu/ml",
+      "Category": "GYNAECOLOGY"
+    },
+    {
+      "Sr. No.": "39",
+      "Generic Name": "Citicoline Injection",
+      "Strength": "250 mg/ml",
+      "Category": "PSYCHOSTIMULANTS"
+    },
+    {
+      "Sr. No.": "40",
+      "Generic Name": "Folic Acid Injection",
+      "Strength": "5 mg/ml",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "41",
+      "Generic Name": "Ascorbic Acid Injection",
+      "Strength": "500 mg/2 ml",
+      "Category": "ANTIOXIDANTS"
+    },
+    {
+      "Sr. No.": "42",
+      "Generic Name": "Ascorbic Acid Injection",
+      "Strength": "100 mg/2 ml",
+      "Category": "ANTIOXIDANTS"
+    },
+    {
+      "Sr. No.": "43",
+      "Generic Name": "Ketoprofen Injection",
+      "Strength": "100mg/2ml",
+      "Category": "NSAIDS"
+    },
+    {
+      "Sr. No.": "44",
+      "Generic Name": "Bacteriostatic Water For Injection USP",
+      "Strength": "\u2014",
+      "Category": ""
+    },
+    {
+      "Sr. No.": "45",
+      "Generic Name": "Combipack Of Vitamin C Injection Bp &Vitamin B12, Folic Acid & Nicotinamide Injection",
+      "Strength": "\u2014",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "46",
+      "Generic Name": "Vitamin C Injection",
+      "Strength": "150 mg/1.5ml",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "47",
+      "Generic Name": "Vitamin B12, Folic Acid & Nicotinamide Injection",
+      "Strength": "\u2014",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "48",
+      "Generic Name": "Diclofenac Potassium Injection",
+      "Strength": "25 mg/ml",
+      "Category": "NSAIDS"
+    },
+    {
+      "Sr. No.": "49",
+      "Generic Name": "Ergocalciferol Injection",
+      "Strength": "6,00,000 iu/2 ml",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "50",
+      "Generic Name": "Chlorpromazine Injection",
+      "Strength": "25 mg/ml",
+      "Category": "ANTIPSYCHOTICS OR NEUROLEPTIC MEDICATION"
+    },
+    {
+      "Sr. No.": "51",
+      "Generic Name": "Nefopam Hydrochloride Injection",
+      "Strength": "10 mg/ml",
+      "Category": "ANALGESIC AND ANTIPYRETIC"
+    },
+    {
+      "Sr. No.": "53",
+      "Generic Name": "Famotidine Injection",
+      "Strength": "10 mg/ml",
+      "Category": "H2 BLOCKERS"
+    },
+    {
+      "Sr. No.": "54",
+      "Generic Name": "Midazolam Injection",
+      "Strength": "3 mg/ml",
+      "Category": "CNS"
+    },
+    {
+      "Sr. No.": "55",
+      "Generic Name": "Diazepam Injection",
+      "Strength": "5 mg/ml",
+      "Category": "CNS"
+    },
+    {
+      "Sr. No.": "56",
+      "Generic Name": "Cimetidine Injection",
+      "Strength": "100 mg/ml",
+      "Category": "H2 BLOCKERS"
+    },
+    {
+      "Sr. No.": "57",
+      "Generic Name": "Bupivacaine Hydrochloride In Dextrose Injection",
+      "Strength": "\u2014",
+      "Category": "ANAESTHETICS"
+    },
+    {
+      "Sr. No.": "58",
+      "Generic Name": "Adrenaline Injection",
+      "Strength": "1 mg/ml",
+      "Category": "SYMPATHOMIMETIC"
+    },
+    {
+      "Sr. No.": "59",
+      "Generic Name": "Tranexamic Acid Injection",
+      "Strength": "500 mg/5 ml",
+      "Category": "GYNAECOLOGY"
+    },
+    {
+      "Sr. No.": "60",
+      "Generic Name": "Meloxicam Injection",
+      "Strength": "15 mg/2 ml",
+      "Category": "NSAIDS"
+    },
+    {
+      "Sr. No.": "61",
+      "Generic Name": "Vitamin B Complex Injection",
+      "Strength": "\u2014",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "62",
+      "Generic Name": "Chlorpromazine Injection",
+      "Strength": "25 mg/ml",
+      "Category": "ANTIPSYCHOTICS OR NEUROLEPTIC MEDICATION"
+    },
+    {
+      "Sr. No.": "63",
+      "Generic Name": "Diclofenac Sodium,Betamethasone Sodium & Hydroxycobalamine Sulphate Injections",
+      "Strength": "\u2014",
+      "Category": "NSAIDs, Corticosteroids,& Vitamin"
+    },
+    {
+      "Sr. No.": "64",
+      "Generic Name": "Piroxicam Injection",
+      "Strength": "20 mg/ml",
+      "Category": "NSAIDs"
+    },
+    {
+      "Sr. No.": "65",
+      "Generic Name": "Clemastine Injection",
+      "Strength": "1 mg/ml",
+      "Category": "Antihistamines"
+    },
+    {
+      "Sr. No.": "66",
+      "Generic Name": "Midazolam Injection",
+      "Strength": "5 mg/ml",
+      "Category": "CNS"
+    },
+    {
+      "Sr. No.": "67",
+      "Generic Name": "Midazolam Injection",
+      "Strength": "3 mg/ml",
+      "Category": "CNS"
+    },
+    {
+      "Sr. No.": "68",
+      "Generic Name": "Cyanocobalamin(Vit. B12) Injections",
+      "Strength": "250mcg/ml",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "69",
+      "Generic Name": "Clonidine Hydrochloride Injection 150 mcg/ml",
+      "Strength": "150 mcg/1ml",
+      "Category": "Antihypertensive drug"
+    },
+    {
+      "Sr. No.": "70",
+      "Generic Name": "Thiocolchicoside Injection 4 mg/2 ml",
+      "Strength": "4mg/2ml",
+      "Category": "skelatal muscle relaxants"
+    },
+    {
+      "Sr. No.": "71",
+      "Generic Name": "Phytomenadione Injection BP 1mg/0.5 ml",
+      "Strength": "1mg/0.5ml",
+      "Category": "CARDIOVASCULAR DRUGS"
+    },
+    {
+      "Sr. No.": "72",
+      "Generic Name": "Phenobarbital Sodium Injection USP 200 mg/ml",
+      "Strength": "200mg/ml",
+      "Category": "Barbiturate drug"
+    },
+    {
+      "Sr. No.": "73",
+      "Generic Name": "Tolperisone Hydrochloride & Lidocaine Hydrochloride Injection",
+      "Strength": "\u2014",
+      "Category": "MUSCLE RELAXANTS"
+    },
+    {
+      "Sr. No.": "74",
+      "Generic Name": "Tolperisone Injection 100mg/ml",
+      "Strength": "100mg/ml",
+      "Category": "MUSCLE RELAXANTS"
+    },
+    {
+      "Sr. No.": "75",
+      "Generic Name": "Betamethasone Sodium Phosphate Solution For Injection USP 4 mg/ml",
+      "Strength": "4mg/ml",
+      "Category": "CORTICOSTEROIDS"
+    },
+    {
+      "Sr. No.": "76",
+      "Generic Name": "Diclofenac Sodium 75 Mg,Betamethasone 2mg & Vitamin B12 10 mcg Injection",
+      "Strength": "\u2014",
+      "Category": "NSAIDs, Corticosteroids,& Vitamin"
+    },
+    {
+      "Sr. No.": "77",
+      "Generic Name": "Midazolam Injection USP 3mg/ml",
+      "Strength": "3mg/ml",
+      "Category": "CNS"
+    },
+    {
+      "Sr. No.": "78",
+      "Generic Name": "Ondansetron Injection USP 8 mg/ 4 ml",
+      "Strength": "8mg/4ml",
+      "Category": "ANTIEMETIC"
+    },
+    {
+      "Sr. No.": "79",
+      "Generic Name": "Prochlorperazine Mesylate Injection 12.5 mg/ml",
+      "Strength": "12.5 mg/ml",
+      "Category": "ANTIPSYCHOTICS OR NEUROLEPTIC MEDICATION"
+    },
+    {
+      "Sr. No.": "80",
+      "Generic Name": "Metoclopramide Injection BP 5 mg/ml",
+      "Strength": "5 mg/ml",
+      "Category": "PROKINETIC AGENTS"
+    },
+    {
+      "Sr. No.": "81",
+      "Generic Name": "Clindamycin Injection USP 600 mg/4ml",
+      "Strength": "600 mg/4ml",
+      "Category": "ANTIINFECTIVE"
+    },
+    {
+      "Sr. No.": "82",
+      "Generic Name": "Haloperidol Injection BP 5 mg/ml",
+      "Strength": "5 mg/ml",
+      "Category": "ANTIPSYCHOTICS OR NEUROLEPTIC MEDICATION"
+    },
+    {
+      "Sr. No.": "83",
+      "Generic Name": "Fluphenazine Decanoate Injection BP 25 mg/ml",
+      "Strength": "25 mg/ml",
+      "Category": "ANTIPSYCHOTICS"
+    },
+    {
+      "Sr. No.": "84",
+      "Generic Name": "Diazepam Injection Bp 5 mg/ml",
+      "Strength": "5 mg/ml",
+      "Category": "CNS"
+    },
+    {
+      "Sr. No.": "85",
+      "Generic Name": "Levocarnitine Solution For Injection 1g/5 ml",
+      "Strength": "1g /5ml",
+      "Category": "QUATERNARY AMMONIUM COMPOUD"
+    },
+    {
+      "Sr. No.": "86",
+      "Generic Name": "Furosemide Injection 10 mg/ml",
+      "Strength": "10 mg/ml",
+      "Category": "DIURETIC"
+    },
+    {
+      "Sr. No.": "87",
+      "Generic Name": "Ketorolac Tromethamine Injection USP 60 mg/2 ml",
+      "Strength": "60 mg/2ml",
+      "Category": "NSAIDS"
+    },
+    {
+      "Sr. No.": "88",
+      "Generic Name": "Betamethasone As Sodium Phosphate & Betamethasone As Dipropionate Injection",
+      "Strength": "\u2013",
+      "Category": "CORTICOSTEROIDS"
+    },
+    {
+      "Sr. No.": "89",
+      "Generic Name": "Digoxin Injection USP 250 Mcg(0.25 mg)/1ml",
+      "Strength": "250 mcg/1ml",
+      "Category": "CARDIOVASCULAR DRUGS"
+    },
+    {
+      "Sr. No.": "90",
+      "Generic Name": "Methylprednisolone Acetate Injection BP",
+      "Strength": "80mg/2ml",
+      "Category": "Corticosteroids"
+    },
+    {
+      "Sr. No.": "91",
+      "Generic Name": "Methylprednisolone Acetate Injection BP",
+      "Strength": "40mg/2ml",
+      "Category": "Corticosteroids"
+    },
+    {
+      "Sr. No.": "92",
+      "Generic Name": "Paracetamol,Orphenadrin Citrate & Diclofenac Potassium Injection",
+      "Strength": "\u2013",
+      "Category": "NSAIDs, Anticholinergic"
+    },
+    {
+      "Sr. No.": "93",
+      "Generic Name": "Cholecalciferol Injection 300000 IU/ml",
+      "Strength": "300000 iu/ml",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "94",
+      "Generic Name": "Oxytocin Injection BP 10 IU/ml",
+      "Strength": "10 IU/ml",
+      "Category": "Oxytocic hormone"
+    },
+    {
+      "Sr. No.": "95",
+      "Generic Name": "Magnesium Sulfate Injection BP 20% W/V",
+      "Strength": "20 mg/ml",
+      "Category": "minerals"
+    },
+    {
+      "Sr. No.": "96",
+      "Generic Name": "Dextrose Injection Usp 50 % W/V",
+      "Strength": "500mg/ml",
+      "Category": "Glucose elavating agent"
+    },
+    {
+      "Sr. No.": "97",
+      "Generic Name": "Calcium Gluconate Injection BP 1g/10ml",
+      "Strength": "100 mg/ml",
+      "Category": "Cardioprotective agent"
+    },
+    {
+      "Sr. No.": "98",
+      "Generic Name": "Ondansetron Injection USP 4mg/2ml",
+      "Strength": "4mg/2ml",
+      "Category": "ANTIEMETIC"
+    },
+    {
+      "Sr. No.": "99",
+      "Generic Name": "Etamsylate Injection 250mg/2ml",
+      "Strength": "250 mg/2ml",
+      "Category": "HEMOSTATIC AGENT"
+    },
+    {
+      "Sr. No.": "100",
+      "Generic Name": "Dexketoprofen Injection 50 mg/2ml",
+      "Strength": "50 mg/2ml",
+      "Category": "anesthatics"
+    },
+    {
+      "Sr. No.": "101",
+      "Generic Name": "Drotaverine Hydrochloride Injection 40 mg/4ml",
+      "Strength": "40 mg/4ml",
+      "Category": "Antispasmodic drug"
+    },
+    {
+      "Sr. No.": "102",
+      "Generic Name": "Vit.A+B1+B2+B3+B6+B12+D2+D L Alpha Tocopherol And D-Panthenol Injection 10 ml",
+      "Strength": "\u2013",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "103",
+      "Generic Name": "Dipyrone Injection 500mg/ml",
+      "Strength": "500 mg/ml",
+      "Category": "NSAIDs"
+    },
+    {
+      "Sr. No.": "104",
+      "Generic Name": "Phytomenadione Injection BP 10mg/ml",
+      "Strength": "10mg/ml",
+      "Category": "CARDIOVASCULAR DRUGS"
+    },
+    {
+      "Sr. No.": "105",
+      "Generic Name": "Diazepam Injection Bp 10 mg/ml",
+      "Strength": "10mg/ml",
+      "Category": "CNS"
+    },
+    {
+      "Sr. No.": "106",
+      "Generic Name": "Aminophylline Injection BP 25mg/ml",
+      "Strength": "25mg/ml",
+      "Category": "Bronchodilators"
+    },
+    {
+      "Sr. No.": "107",
+      "Generic Name": "Metoprolol Tartrate Injection USP 1mg/ml",
+      "Strength": "1mg/ml",
+      "Category": "beta blocker"
+    },
+    {
+      "Sr. No.": "108",
+      "Generic Name": "Calcium Chloride Injection USP 10 % W/V",
+      "Strength": "100mg/ml",
+      "Category": "minerals"
+    },
+    {
+      "Sr. No.": "109",
+      "Generic Name": "Lidocaine Hydrochloride Injection BP 1 % W/V",
+      "Strength": "10mg/ml",
+      "Category": "Antiarrhythmic agent"
+    },
+    {
+      "Sr. No.": "110",
+      "Generic Name": "Meloxicam 15 Mg,Cyanocobalamin 5 mg & Betamethasone 0.30 mg Injection",
+      "Strength": "\u2013",
+      "Category": "NSAIDs, vitamin, Corticosteroid"
+    },
+    {
+      "Sr. No.": "111",
+      "Generic Name": "Methylcobalamin Injection 500 mcg/ml",
+      "Strength": "500mcg/ml",
+      "Category": "VITAMINS"
+    },
+    {
+      "Sr. No.": "112",
+      "Generic Name": "Orphenadrin Citrate & Paracetamol Injection",
+      "Strength": "\u2013",
+      "Category": "NSAIDs, Anticholinergic"
+    },
+    {
+      "Sr. No.": "113",
+      "Generic Name": "Piroxicam Injection 20 mg/ml",
+      "Strength": "20mg/ml",
+      "Category": "NSAIDs"
+    },
+    {
+      "Sr. No.": "114",
+      "Generic Name": "Flupentixol decanoate injection",
+      "Strength": "20 mg/ml",
+      "Category": "Antipsychotic"
+    },
+    {
+      "Sr. No.": "115",
+      "Generic Name": "Flupentixol decanoate injection",
+      "Strength": "40 mg/2ml",
+      "Category": "Antipsychotic"
+    },
+    {
+      "Sr. No.": "116",
+      "Generic Name": "Phenylephrine Hydrochloride injection 50 mcg/ml",
+      "Strength": "50 mcg/ml",
+      "Category": "Anti-hypertensive"
+    },
+    {
+      "Sr. No.": "117",
+      "Generic Name": "Piroxicam, Prednisolone sodium phosphate & hydroxocobalamin acetate injection",
+      "Strength": ".",
+      "Category": "NSAIDs, Corticosteroids,& Vitamin"
+    },
+    {
+      "Sr. No.": "118",
+      "Generic Name": "Diclofenac potassium, Betamethasone & vitamin B12 Injection",
+      "Strength": ".",
+      "Category": "NSAIDs, Corticosteroids,& Vitamin"
+    }
+  ],
+  "ampoule_under_development": [
+    {
+      "Sr. No.": "1",
+      "Generic Name": "Ulinastatin 100000 IU 5 ml",
+      "Strength": "100000 IU / 5ML",
+      "Category": ""
+    },
+    {
+      "Sr. No.": "2",
+      "Generic Name": "Carbetocin injection 100mcg/ml",
+      "Strength": "100 mcg/ml",
+      "Category": "Uterotonic agent"
+    },
+    {
+      "Sr. No.": "3",
+      "Generic Name": "tetracosactide injection",
+      "Strength": "250 mg/ml",
+      "Category": ""
+    },
+    {
+      "Sr. No.": "4",
+      "Generic Name": "Aprotinin injection",
+      "Strength": "10000 IU",
+      "Category": "Antifibrinolytic"
+    }
+  ],
+  "pfs_commercial": [
+    {
+      "Sr. No.": "1",
+      "Generic Name": "Dobutamine Injection USP",
+      "Strength": "50 mg/ml",
+      "Category": "Beta-1 agonist"
+    },
+    {
+      "Sr. No.": "2",
+      "Generic Name": "Dopamine Hydrochloride Injection USP",
+      "Strength": "40 mg/ml",
+      "Category": "catecholamine drug"
+    },
+    {
+      "Sr. No.": "3",
+      "Generic Name": "Heparin Injection BP",
+      "Strength": "5000 IU",
+      "Category": "anticoagulant"
+    },
+    {
+      "Sr. No.": "4",
+      "Generic Name": "Heparin Injection BP",
+      "Strength": "1000 IU",
+      "Category": "anticoagulant"
+    },
+    {
+      "Sr. No.": "5",
+      "Generic Name": "Adenosine Injection USP",
+      "Strength": "3mg",
+      "Category": "Antiarrhythmic"
+    },
+    {
+      "Sr. No.": "6",
+      "Generic Name": "Sterile Noradrenaline Concentrate BP",
+      "Strength": "2mg",
+      "Category": "sympathomimatic drug"
+    },
+    {
+      "Sr. No.": "7",
+      "Generic Name": "Glycopyrrolate Injection USP",
+      "Strength": "0.2 mg",
+      "Category": "Anticholinergics"
+    },
+    {
+      "Sr. No.": "8",
+      "Generic Name": "Neostigmine Injection BP",
+      "Strength": "0.5 mg",
+      "Category": "Cholinesterase inhibitor"
+    },
+    {
+      "Sr. No.": "9",
+      "Generic Name": "Tranexamic Acid Injection BP",
+      "Strength": "100 mg",
+      "Category": "Gynaecology"
+    },
+    {
+      "Sr. No.": "10",
+      "Generic Name": "Oxytocin Injection BP",
+      "Strength": "5 IU",
+      "Category": "oxytocic hormon"
+    },
+    {
+      "Sr. No.": "11",
+      "Generic Name": "Iron Sucrose Injection BP",
+      "Strength": "20 mg",
+      "Category": "Iron deficiency Anemia"
+    },
+    {
+      "Sr. No.": "12",
+      "Generic Name": "Iron deficiency Anemia",
+      "Strength": "\u2013",
+      "Category": "Vitamins"
+    },
+    {
+      "Sr. No.": "13",
+      "Generic Name": "Sodium Hyaluronate Injection",
+      "Strength": "1.0 %w/v",
+      "Category": "Antiarticular"
+    },
+    {
+      "Sr. No.": "14",
+      "Generic Name": "Sodium Chloride Injection USP",
+      "Strength": "9 mg",
+      "Category": "Ionic compound"
+    },
+    {
+      "Sr. No.": "15",
+      "Generic Name": "Sterilised Water For Injection BP",
+      "Strength": "\u2013",
+      "Category": ""
+    },
+    {
+      "Sr. No.": "16",
+      "Generic Name": "Labetalol Injection BP",
+      "Strength": "5mg",
+      "Category": "Beta blockers"
+    },
+    {
+      "Sr. No.": "17",
+      "Generic Name": "Granisetron Hydrochloride Injection USP",
+      "Strength": "1mg",
+      "Category": "5-HT3 antagonist"
+    },
+    {
+      "Sr. No.": "18",
+      "Generic Name": "Isoxuprine Hydrochloride Injection",
+      "Strength": "5mg",
+      "Category": "Vasodilatore"
+    },
+    {
+      "Sr. No.": "19",
+      "Generic Name": "Clindamycine Injection USP",
+      "Strength": "150 mg",
+      "Category": "Antibiotic, Lincosamide drug class"
+    },
+    {
+      "Sr. No.": "20",
+      "Generic Name": "Methylcobalmin & Multivitamine Injection",
+      "Strength": "1000 Mcg",
+      "Category": "Vitamins"
+    },
+    {
+      "Sr. No.": "21",
+      "Generic Name": "Terbutaline Injection",
+      "Strength": "0.5 mg",
+      "Category": "Beta agonist"
+    },
+    {
+      "Sr. No.": "22",
+      "Generic Name": "Hydroxypropyl Methylcellulose Opthamic Solution USP",
+      "Strength": "2%w/v",
+      "Category": "Opthalmic"
+    },
+    {
+      "Sr. No.": "23",
+      "Generic Name": "Pancuronium Injection BP",
+      "Strength": "2mg",
+      "Category": "Muscle relaxants"
+    },
+    {
+      "Sr. No.": "24",
+      "Generic Name": "Torsemide Injection",
+      "Strength": "100 mg",
+      "Category": "Diuretics"
+    },
+    {
+      "Sr. No.": "25",
+      "Generic Name": "Enoxaparin injection USP",
+      "Strength": "",
+      "Category": "Anticoagulant"
+    }
+  ],
+  "pfs_under_development": [
+    {
+      "Sr. No.": "1",
+      "Generic Name": "adalimumab injection",
+      "Strength": "40 mg",
+      "Category": "TNF Blocker"
+    },
+    {
+      "Sr. No.": "2",
+      "Generic Name": "Bemiparin sodium",
+      "Strength": "2500 IU",
+      "Category": "Anticoagulant"
+    },
+    {
+      "Sr. No.": "3",
+      "Generic Name": "Bemiparin sodium",
+      "Strength": "3500 IU",
+      "Category": "Anticoagulant"
+    },
+    {
+      "Sr. No.": "4",
+      "Generic Name": "Bemiparin sodium",
+      "Strength": "5000 IU",
+      "Category": "Anticoagulant"
+    },
+    {
+      "Sr. No.": "5",
+      "Generic Name": "Bemiparin sodium",
+      "Strength": "7500 IU",
+      "Category": "Anticoagulant"
+    },
+    {
+      "Sr. No.": "6",
+      "Generic Name": "Sodium Hyaluronate Injection",
+      "Strength": "15 mg",
+      "Category": "Antiarticular"
+    },
+    {
+      "Sr. No.": "7",
+      "Generic Name": "Sodium Hyaluronate Injection",
+      "Strength": "40 mg",
+      "Category": "Antiarticular"
+    },
+    {
+      "Sr. No.": "8",
+      "Generic Name": "Sodium Hyaluronate Injection",
+      "Strength": "90 mg",
+      "Category": "Antiarticular"
+    },
+    {
+      "Sr. No.": "9",
+      "Generic Name": "Sodium Hyaluronate Injection",
+      "Strength": "",
+      "Category": "Opthalmic"
+    },
+    {
+      "Sr. No.": "10",
+      "Generic Name": "Mycobaterium W",
+      "Strength": "",
+      "Category": "Immunomodulator"
+    },
+    {
+      "Sr. No.": "11",
+      "Generic Name": "Fondaparinax injection",
+      "Strength": "2.5 mg/7.5 mg",
+      "Category": "Anticoagulant"
+    },
+    {
+      "Sr. No.": "12",
+      "Generic Name": "Hydroxypropylmethyalcellulose",
+      "Strength": "2%w/v",
+      "Category": "Opthalmic"
+    },
+    {
+      "Sr. No.": "13",
+      "Generic Name": "FERRIC CARBOXYMALTOSE injection",
+      "Strength": "500 MG/750 MG",
+      "Category": "Iron deficiency Anemia"
+    },
+    {
+      "Sr. No.": "14",
+      "Generic Name": "Nadroparina Calcia injection",
+      "Strength": "5700 IU",
+      "Category": "Anticoagulant"
+    },
+    {
+      "Sr. No.": "15",
+      "Generic Name": "Darbepoetin alfa injection",
+      "Strength": "20 mcg/40mcg",
+      "Category": "Antineoplastic"
+    }
+  ]
+}

@@ -1,0 +1,1862 @@
+{
+  "ok": 155,
+  "errors": 1,
+  "total_bytes": 19080037,
+  "items": [
+    {
+      "url": "https://aykon.in/wp-content/uploads/Challenges-in-Pharma-Manufacturing.jpg",
+      "local_path": "assets/blogs/Challenges-in-Pharma-Manufacturing.jpg",
+      "category": "blogs",
+      "bytes": 32085,
+      "used_on_pages": [
+        "blogs__challenges-in-pharma-manufacturing"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Challenges-in-Pharma-Manufacturing.webp",
+      "local_path": "assets/blogs/Challenges-in-Pharma-Manufacturing.webp",
+      "category": "blogs",
+      "bytes": 27710,
+      "used_on_pages": [
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Facility-Design-for-Excellence.jpg",
+      "local_path": "assets/blogs/Facility-Design-for-Excellence.jpg",
+      "category": "blogs",
+      "bytes": 89524,
+      "used_on_pages": [
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Facility-Design-for-Excellence.webp",
+      "local_path": "assets/blogs/Facility-Design-for-Excellence.webp",
+      "category": "blogs",
+      "bytes": 89202,
+      "used_on_pages": [
+        "blogs",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/The-Role-of-GMP-Good-Manufacturing-Practices.jpg",
+      "local_path": "assets/blogs/The-Role-of-GMP-Good-Manufacturing-Practices.jpg",
+      "category": "blogs",
+      "bytes": 50675,
+      "used_on_pages": [
+        "blogs__the-role-of-gmp-good-manufacturing-practices"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/The-Role-of-GMP-Good-Manufacturing-Practices.webp",
+      "local_path": "assets/blogs/The-Role-of-GMP-Good-Manufacturing-Practices.webp",
+      "category": "blogs",
+      "bytes": 45970,
+      "used_on_pages": [
+        "blogs",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/The-Role-of-Technology-in-Pharmaceutical-Manufacturing.jpg",
+      "local_path": "assets/blogs/The-Role-of-Technology-in-Pharmaceutical-Manufacturing.jpg",
+      "category": "blogs",
+      "bytes": 78720,
+      "used_on_pages": [
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/The-Role-of-Technology-in-Pharmaceutical-Manufacturing.webp",
+      "local_path": "assets/blogs/The-Role-of-Technology-in-Pharmaceutical-Manufacturing.webp",
+      "category": "blogs",
+      "bytes": 78232,
+      "used_on_pages": [
+        "blogs",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Understanding-Pharmaceutical-Manufacturing.jpg",
+      "local_path": "assets/blogs/Understanding-Pharmaceutical-Manufacturing.jpg",
+      "category": "blogs",
+      "bytes": 59493,
+      "used_on_pages": [
+        "blogs__understanding-pharmaceutical-manufacturing"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Understanding-Pharmaceutical-Manufacturing.webp",
+      "local_path": "assets/blogs/Understanding-Pharmaceutical-Manufacturing.webp",
+      "category": "blogs",
+      "bytes": 54964,
+      "used_on_pages": [
+        "blogs",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Aykon-Logo1.png",
+      "local_path": null,
+      "category": "brand",
+      "bytes": 0,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "error: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Fevicon.webp",
+      "local_path": "assets/brand/Fevicon.webp",
+      "category": "brand",
+      "bytes": 1916,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Map.webp",
+      "local_path": "assets/brand/Map.webp",
+      "category": "brand",
+      "bytes": 27308,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/aykon-logo-1.webp",
+      "local_path": "assets/brand/aykon-logo-1.webp",
+      "category": "brand",
+      "bytes": 3818,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/aykon-logo.webp",
+      "local_path": "assets/brand/aykon-logo.webp",
+      "category": "brand",
+      "bytes": 3124,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/aykon-map.webp",
+      "local_path": "assets/brand/aykon-map.webp",
+      "category": "brand",
+      "bytes": 32408,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/fda-logo.webp",
+      "local_path": "assets/certifications/fda-logo.webp",
+      "category": "certifications",
+      "bytes": 3822,
+      "used_on_pages": [
+        "about",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/glp-logo.webp",
+      "local_path": "assets/certifications/glp-logo.webp",
+      "category": "certifications",
+      "bytes": 4290,
+      "used_on_pages": [
+        "about",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/gmp-logo.webp",
+      "local_path": "assets/certifications/gmp-logo.webp",
+      "category": "certifications",
+      "bytes": 5002,
+      "used_on_pages": [
+        "about",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/map-aykon.webp",
+      "local_path": "assets/brand/map-aykon.webp",
+      "category": "brand",
+      "bytes": 29340,
+      "used_on_pages": [
+        "about"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/who-gmp-logo.webp",
+      "local_path": "assets/certifications/who-gmp-logo.webp",
+      "category": "certifications",
+      "bytes": 5508,
+      "used_on_pages": [
+        "about",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/GLP-certificate.jpg",
+      "local_path": "assets/certifications/GLP-certificate.jpg",
+      "category": "certifications",
+      "bytes": 25765,
+      "used_on_pages": [
+        "about",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/GLP-certificate.webp",
+      "local_path": "assets/certifications/GLP-certificate.webp",
+      "category": "certifications",
+      "bytes": 24124,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/form-28-certificate.jpg",
+      "local_path": "assets/certifications/form-28-certificate.jpg",
+      "category": "certifications",
+      "bytes": 44366,
+      "used_on_pages": [
+        "about",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/form-28-certificate.webp",
+      "local_path": "assets/certifications/form-28-certificate.webp",
+      "category": "certifications",
+      "bytes": 42642,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/gmp-certificate.jpg",
+      "local_path": "assets/certifications/gmp-certificate.jpg",
+      "category": "certifications",
+      "bytes": 29989,
+      "used_on_pages": [
+        "about",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/gmp-certificate.webp",
+      "local_path": "assets/certifications/gmp-certificate.webp",
+      "category": "certifications",
+      "bytes": 28320,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/who-gmp-certificate-new.jpg",
+      "local_path": "assets/certifications/who-gmp-certificate-new.jpg",
+      "category": "certifications",
+      "bytes": 34482,
+      "used_on_pages": [
+        "about",
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/who-gmp-certificate-new.webp",
+      "local_path": "assets/certifications/who-gmp-certificate-new.webp",
+      "category": "certifications",
+      "bytes": 33126,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/1-2.webp",
+      "local_path": "assets/facility-and-events/1-2.webp",
+      "category": "facility-and-events",
+      "bytes": 30838,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/10.webp",
+      "local_path": "assets/facility-and-events/10.webp",
+      "category": "facility-and-events",
+      "bytes": 22194,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/111.webp",
+      "local_path": "assets/facility-and-events/111.webp",
+      "category": "facility-and-events",
+      "bytes": 26722,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/12.webp",
+      "local_path": "assets/facility-and-events/12.webp",
+      "category": "facility-and-events",
+      "bytes": 46680,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/16.webp",
+      "local_path": "assets/facility-and-events/16.webp",
+      "category": "facility-and-events",
+      "bytes": 82662,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/17.webp",
+      "local_path": "assets/facility-and-events/17.webp",
+      "category": "facility-and-events",
+      "bytes": 74070,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/2.webp",
+      "local_path": "assets/facility-and-events/2.webp",
+      "category": "facility-and-events",
+      "bytes": 18280,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/33.webp",
+      "local_path": "assets/facility-and-events/33.webp",
+      "category": "facility-and-events",
+      "bytes": 38886,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/4.webp",
+      "local_path": "assets/facility-and-events/4.webp",
+      "category": "facility-and-events",
+      "bytes": 28522,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/5.webp",
+      "local_path": "assets/facility-and-events/5.webp",
+      "category": "facility-and-events",
+      "bytes": 23066,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/6.webp",
+      "local_path": "assets/facility-and-events/6.webp",
+      "category": "facility-and-events",
+      "bytes": 12884,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/7.webp",
+      "local_path": "assets/facility-and-events/7.webp",
+      "category": "facility-and-events",
+      "bytes": 23400,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/88.webp",
+      "local_path": "assets/facility-and-events/88.webp",
+      "category": "facility-and-events",
+      "bytes": 14406,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/9.webp",
+      "local_path": "assets/facility-and-events/9.webp",
+      "category": "facility-and-events",
+      "bytes": 29402,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Aykon-Biosciences-Pvt.-Ltd.-1.webp",
+      "local_path": "assets/facility-and-events/Aykon-Biosciences-Pvt.-Ltd.-1.webp",
+      "category": "facility-and-events",
+      "bytes": 63172,
+      "used_on_pages": [
+        "home",
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Aykon-Biosciences-Pvt.-Ltd.-2.webp",
+      "local_path": "assets/facility-and-events/Aykon-Biosciences-Pvt.-Ltd.-2.webp",
+      "category": "facility-and-events",
+      "bytes": 27952,
+      "used_on_pages": [
+        "blogs",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Aykon-Biosciences-Pvt.-Ltd.-3.webp",
+      "local_path": "assets/facility-and-events/Aykon-Biosciences-Pvt.-Ltd.-3.webp",
+      "category": "facility-and-events",
+      "bytes": 44692,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CPHI-2025-2.webp",
+      "local_path": "assets/facility-and-events/CPHI-2025-2.webp",
+      "category": "facility-and-events",
+      "bytes": 172574,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CPHI-2025-3.jpg",
+      "local_path": "assets/facility-and-events/CPHI-2025-3.jpg",
+      "category": "facility-and-events",
+      "bytes": 226759,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CPHI-2025-3.webp",
+      "local_path": "assets/facility-and-events/CPHI-2025-3.webp",
+      "category": "facility-and-events",
+      "bytes": 245138,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CPHI-2025-4-scaled.jpg",
+      "local_path": "assets/facility-and-events/CPHI-2025-4-scaled.jpg",
+      "category": "facility-and-events",
+      "bytes": 238594,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CPHI-2025-4.webp",
+      "local_path": "assets/facility-and-events/CPHI-2025-4.webp",
+      "category": "facility-and-events",
+      "bytes": 286082,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CPHI-2025-5.jpg",
+      "local_path": "assets/facility-and-events/CPHI-2025-5.jpg",
+      "category": "facility-and-events",
+      "bytes": 222538,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CPHI-2025-5.webp",
+      "local_path": "assets/facility-and-events/CPHI-2025-5.webp",
+      "category": "facility-and-events",
+      "bytes": 246064,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CPHI-2025.jpg",
+      "local_path": "assets/facility-and-events/CPHI-2025.jpg",
+      "category": "facility-and-events",
+      "bytes": 226640,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CPHI-2025.webp",
+      "local_path": "assets/facility-and-events/CPHI-2025.webp",
+      "category": "facility-and-events",
+      "bytes": 248710,
+      "used_on_pages": [
+        "events"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CYANOCEN-B12.webp",
+      "local_path": "assets/products/ampoule/CYANOCEN-B12.webp",
+      "category": "products/ampoule",
+      "bytes": 7930,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Chemical_Lab_Technology-min.webp",
+      "local_path": "assets/facility-and-events/Chemical_Lab_Technology-min.webp",
+      "category": "facility-and-events",
+      "bytes": 70854,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Image-1.webp",
+      "local_path": "assets/management/Image-1.webp",
+      "category": "management",
+      "bytes": 13152,
+      "used_on_pages": [
+        "management"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Image-2.webp",
+      "local_path": "assets/management/Image-2.webp",
+      "category": "management",
+      "bytes": 14988,
+      "used_on_pages": [
+        "management"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Image-3.webp",
+      "local_path": "assets/management/Image-3.webp",
+      "category": "management",
+      "bytes": 13240,
+      "used_on_pages": [
+        "management"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Production.webp",
+      "local_path": "assets/facility-and-events/Production.webp",
+      "category": "facility-and-events",
+      "bytes": 12158,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Quality-Assurance.webp",
+      "local_path": "assets/facility-and-events/Quality-Assurance.webp",
+      "category": "facility-and-events",
+      "bytes": 21558,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Quality-Control.webp",
+      "local_path": "assets/facility-and-events/Quality-Control.webp",
+      "category": "facility-and-events",
+      "bytes": 17948,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Regulatory-Affairs.webp",
+      "local_path": "assets/facility-and-events/Regulatory-Affairs.webp",
+      "category": "facility-and-events",
+      "bytes": 17936,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Untitled-1.webp",
+      "local_path": "assets/facility-and-events/Untitled-1.webp",
+      "category": "facility-and-events",
+      "bytes": 46228,
+      "used_on_pages": [
+        "infrastructure"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/exhibition.webp",
+      "local_path": "assets/facility-and-events/exhibition.webp",
+      "category": "facility-and-events",
+      "bytes": 81356,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Collaborative-Environment.webp",
+      "local_path": "assets/icons-and-ui/Collaborative-Environment.webp",
+      "category": "icons-and-ui",
+      "bytes": 1160,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Commitment-to-Excellence.webp",
+      "local_path": "assets/icons-and-ui/Commitment-to-Excellence.webp",
+      "category": "icons-and-ui",
+      "bytes": 1818,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Impactful-Work.webp",
+      "local_path": "assets/icons-and-ui/Impactful-Work.webp",
+      "category": "icons-and-ui",
+      "bytes": 1646,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Innovative-Culture.webp",
+      "local_path": "assets/icons-and-ui/Innovative-Culture.webp",
+      "category": "icons-and-ui",
+      "bytes": 1748,
+      "used_on_pages": [
+        "about",
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Opportunity-for-Growth.webp",
+      "local_path": "assets/icons-and-ui/Opportunity-for-Growth.webp",
+      "category": "icons-and-ui",
+      "bytes": 782,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Work-Life-Balance.webp",
+      "local_path": "assets/icons-and-ui/Work-Life-Balance.webp",
+      "category": "icons-and-ui",
+      "bytes": 972,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/account.webp",
+      "local_path": "assets/icons-and-ui/account.webp",
+      "category": "icons-and-ui",
+      "bytes": 24516,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/achievement.webp",
+      "local_path": "assets/icons-and-ui/achievement.webp",
+      "category": "icons-and-ui",
+      "bytes": 1676,
+      "used_on_pages": [
+        "about"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/briefcase.webp",
+      "local_path": "assets/icons-and-ui/briefcase.webp",
+      "category": "icons-and-ui",
+      "bytes": 328,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/chemistry.webp",
+      "local_path": "assets/icons-and-ui/chemistry.webp",
+      "category": "icons-and-ui",
+      "bytes": 15982,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/completed-task.png",
+      "local_path": "assets/icons-and-ui/completed-task.png",
+      "category": "icons-and-ui",
+      "bytes": 2157,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/completed-task.webp",
+      "local_path": "assets/icons-and-ui/completed-task.webp",
+      "category": "icons-and-ui",
+      "bytes": 1246,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/consistency.webp",
+      "local_path": "assets/icons-and-ui/consistency.webp",
+      "category": "icons-and-ui",
+      "bytes": 1594,
+      "used_on_pages": [
+        "about"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/continuing.webp",
+      "local_path": "assets/icons-and-ui/continuing.webp",
+      "category": "icons-and-ui",
+      "bytes": 1486,
+      "used_on_pages": [
+        "about"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/country-based.png",
+      "local_path": "assets/icons-and-ui/country-based.png",
+      "category": "icons-and-ui",
+      "bytes": 2646,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/country-based.webp",
+      "local_path": "assets/icons-and-ui/country-based.webp",
+      "category": "icons-and-ui",
+      "bytes": 1616,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/dependable.webp",
+      "local_path": "assets/icons-and-ui/dependable.webp",
+      "category": "icons-and-ui",
+      "bytes": 1690,
+      "used_on_pages": [
+        "about"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/globalization.webp",
+      "local_path": "assets/icons-and-ui/globalization.webp",
+      "category": "icons-and-ui",
+      "bytes": 1594,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/happy-client.png",
+      "local_path": "assets/icons-and-ui/happy-client.png",
+      "category": "icons-and-ui",
+      "bytes": 2265,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/happy-client.webp",
+      "local_path": "assets/icons-and-ui/happy-client.webp",
+      "category": "icons-and-ui",
+      "bytes": 1320,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/image.webp",
+      "local_path": "assets/icons-and-ui/image.webp",
+      "category": "icons-and-ui",
+      "bytes": 57146,
+      "used_on_pages": [
+        "about"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/location.webp",
+      "local_path": "assets/icons-and-ui/location.webp",
+      "category": "icons-and-ui",
+      "bytes": 1256,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/mail.webp",
+      "local_path": "assets/icons-and-ui/mail.webp",
+      "category": "icons-and-ui",
+      "bytes": 636,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/phone-call.webp",
+      "local_path": "assets/icons-and-ui/phone-call.webp",
+      "category": "icons-and-ui",
+      "bytes": 1282,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/save-money.webp",
+      "local_path": "assets/icons-and-ui/save-money.webp",
+      "category": "icons-and-ui",
+      "bytes": 558,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/search.png",
+      "local_path": "assets/icons-and-ui/search.png",
+      "category": "icons-and-ui",
+      "bytes": 2088,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/search.webp",
+      "local_path": "assets/icons-and-ui/search.webp",
+      "category": "icons-and-ui",
+      "bytes": 1096,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/success.gif",
+      "local_path": "assets/icons-and-ui/success.gif",
+      "category": "icons-and-ui",
+      "bytes": 11383,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/trust.webp",
+      "local_path": "assets/icons-and-ui/trust.webp",
+      "category": "icons-and-ui",
+      "bytes": 1600,
+      "used_on_pages": [
+        "about"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/vacancy.webp",
+      "local_path": "assets/icons-and-ui/vacancy.webp",
+      "category": "icons-and-ui",
+      "bytes": 524,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Mr.-Rajendra-Panchal.webp",
+      "local_path": "assets/management/Mr.-Rajendra-Panchal.webp",
+      "category": "management",
+      "bytes": 10716,
+      "used_on_pages": [
+        "management"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Mrs.-Komal-Panchal.webp",
+      "local_path": "assets/management/Mrs.-Komal-Panchal.webp",
+      "category": "management",
+      "bytes": 23850,
+      "used_on_pages": [
+        "management"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/directers.webp",
+      "local_path": "assets/management/directers.webp",
+      "category": "management",
+      "bytes": 233104,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/1.webp",
+      "local_path": "assets/pages-media/1.webp",
+      "category": "pages-media",
+      "bytes": 6156,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Career@Aykon.webp",
+      "local_path": "assets/pages-media/Career@Aykon.webp",
+      "category": "pages-media",
+      "bytes": 12968,
+      "used_on_pages": [
+        "career"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/about-goal.jpg",
+      "local_path": "assets/pages-media/about-goal.jpg",
+      "category": "pages-media",
+      "bytes": 13924,
+      "used_on_pages": [
+        "about"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/about-goal.webp",
+      "local_path": "assets/pages-media/about-goal.webp",
+      "category": "pages-media",
+      "bytes": 12648,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/about-mission.jpg",
+      "local_path": "assets/pages-media/about-mission.jpg",
+      "category": "pages-media",
+      "bytes": 14503,
+      "used_on_pages": [
+        "about"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/about-mission.webp",
+      "local_path": "assets/pages-media/about-mission.webp",
+      "category": "pages-media",
+      "bytes": 13260,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/about-vision.jpg",
+      "local_path": "assets/pages-media/about-vision.jpg",
+      "category": "pages-media",
+      "bytes": 23336,
+      "used_on_pages": [
+        "about"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/about-vision.webp",
+      "local_path": "assets/pages-media/about-vision.webp",
+      "category": "pages-media",
+      "bytes": 22442,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/aykon.webp",
+      "local_path": "assets/pages-media/aykon.webp",
+      "category": "pages-media",
+      "bytes": 12766,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/bubblee-AquaClean.webp",
+      "local_path": "assets/pages-media/bubblee-AquaClean.webp",
+      "category": "pages-media",
+      "bytes": 1134,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/career-full-width.jpg",
+      "local_path": "assets/pages-media/career-full-width.jpg",
+      "category": "pages-media",
+      "bytes": 157440,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/career-full-width.webp",
+      "local_path": "assets/pages-media/career-full-width.webp",
+      "category": "pages-media",
+      "bytes": 247596,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/contact-page.jpg",
+      "local_path": "assets/pages-media/contact-page.jpg",
+      "category": "pages-media",
+      "bytes": 72879,
+      "used_on_pages": [
+        "contact",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/contact-page.webp",
+      "local_path": "assets/pages-media/contact-page.webp",
+      "category": "pages-media",
+      "bytes": 38430,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/testi.webp",
+      "local_path": "assets/pages-media/testi.webp",
+      "category": "pages-media",
+      "bytes": 1742,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/under_construction_text.webp",
+      "local_path": "assets/pages-media/under_construction_text.webp",
+      "category": "pages-media",
+      "bytes": 163960,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Aykon-Biosciences-Pvt-Ltd-Product-List-Export-PFS.pdf",
+      "local_path": "assets/pdfs/Aykon-Biosciences-Pvt-Ltd-Product-List-Export-PFS.pdf",
+      "category": "pdfs",
+      "bytes": 119579,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Aykon-Biosciences-Pvt-Ltd-Product-List-Export-ampoule.pdf",
+      "local_path": "assets/pdfs/Aykon-Biosciences-Pvt-Ltd-Product-List-Export-ampoule.pdf",
+      "category": "pdfs",
+      "bytes": 139338,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Aykon-Brochure.pdf",
+      "local_path": "assets/pdfs/Aykon-Brochure.pdf",
+      "category": "pdfs",
+      "bytes": 13268861,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/ATROPINE-1.webp",
+      "local_path": "assets/products/ampoule/ATROPINE-1.webp",
+      "category": "products/ampoule",
+      "bytes": 6508,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/AYDOXINE-1.webp",
+      "local_path": "assets/products/ampoule/AYDOXINE-1.webp",
+      "category": "products/ampoule",
+      "bytes": 7272,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/AYKLO-B12-1.webp",
+      "local_path": "assets/products/ampoule/AYKLO-B12-1.webp",
+      "category": "products/ampoule",
+      "bytes": 7758,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/AYKORT-40-1.webp",
+      "local_path": "assets/products/ampoule/AYKORT-40-1.webp",
+      "category": "products/ampoule",
+      "bytes": 6552,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/AYTRON-1.webp",
+      "local_path": "assets/products/ampoule/AYTRON-1.webp",
+      "category": "products/ampoule",
+      "bytes": 6866,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Ampoule-product.webp",
+      "local_path": "assets/products/ampoule/Ampoule-product.webp",
+      "category": "products/ampoule",
+      "bytes": 7814,
+      "used_on_pages": [
+        "home"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Ampoule-slider.webp",
+      "local_path": "assets/products/ampoule/Ampoule-slider.webp",
+      "category": "products/ampoule",
+      "bytes": 24856,
+      "used_on_pages": [],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/BETACEN.webp",
+      "local_path": "assets/products/ampoule/BETACEN.webp",
+      "category": "products/ampoule",
+      "bytes": 6420,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/BROMHEXINE.webp",
+      "local_path": "assets/products/ampoule/BROMHEXINE.webp",
+      "category": "products/ampoule",
+      "bytes": 7746,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CIMETON-1.webp",
+      "local_path": "assets/products/ampoule/CIMETON-1.webp",
+      "category": "products/ampoule",
+      "bytes": 6862,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CT-KON-1000-1.webp",
+      "local_path": "assets/products/ampoule/CT-KON-1000-1.webp",
+      "category": "products/ampoule",
+      "bytes": 7744,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/CT-KON-500-1.webp",
+      "local_path": "assets/products/ampoule/CT-KON-500-1.webp",
+      "category": "products/ampoule",
+      "bytes": 7830,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/DELMENTON-1.webp",
+      "local_path": "assets/products/ampoule/DELMENTON-1.webp",
+      "category": "products/ampoule",
+      "bytes": 6944,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/DICLOFENAC-SODIUM-BETAMETHASONE-SODIUM-VITAMIN-B12-INJECTION-1.webp",
+      "local_path": "assets/products/ampoule/DICLOFENAC-SODIUM-BETAMETHASONE-SODIUM-VITAMIN-B12-INJECTION-1.webp",
+      "category": "products/ampoule",
+      "bytes": 7158,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/DOBUTAMINE.webp",
+      "local_path": "assets/products/ampoule/DOBUTAMINE.webp",
+      "category": "products/ampoule",
+      "bytes": 8936,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/DOLOKON-PLUS-1.webp",
+      "local_path": "assets/products/ampoule/DOLOKON-PLUS-1.webp",
+      "category": "products/ampoule",
+      "bytes": 8444,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/DOPAMINE-HYDRO.webp",
+      "local_path": "assets/products/ampoule/DOPAMINE-HYDRO.webp",
+      "category": "products/ampoule",
+      "bytes": 10038,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/HISTACEN.webp",
+      "local_path": "assets/products/ampoule/HISTACEN.webp",
+      "category": "products/ampoule",
+      "bytes": 5872,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/IRON-SUCROSE-100.webp",
+      "local_path": "assets/products/ampoule/IRON-SUCROSE-100.webp",
+      "category": "products/ampoule",
+      "bytes": 7830,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/KETOCEN.webp",
+      "local_path": "assets/products/ampoule/KETOCEN.webp",
+      "category": "products/ampoule",
+      "bytes": 7446,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/METROKON-1.webp",
+      "local_path": "assets/products/ampoule/METROKON-1.webp",
+      "category": "products/ampoule",
+      "bytes": 6710,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/NEFON-1.webp",
+      "local_path": "assets/products/ampoule/NEFON-1.webp",
+      "category": "products/ampoule",
+      "bytes": 5008,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/PHENYLEPHRINE-50-INJECTION.webp",
+      "local_path": "assets/products/ampoule/PHENYLEPHRINE-50-INJECTION.webp",
+      "category": "products/ampoule",
+      "bytes": 10186,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/PHENYTOIN-SODIUM-INJECTION-1.webp",
+      "local_path": "assets/products/ampoule/PHENYTOIN-SODIUM-INJECTION-1.webp",
+      "category": "products/ampoule",
+      "bytes": 12464,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/PHYTOMENADIONE-INJECTION.webp",
+      "local_path": "assets/products/ampoule/PHYTOMENADIONE-INJECTION.webp",
+      "category": "products/ampoule",
+      "bytes": 6410,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/PIROBLEND-1.webp",
+      "local_path": "assets/products/ampoule/PIROBLEND-1.webp",
+      "category": "products/ampoule",
+      "bytes": 8004,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/TEXAKON-1.webp",
+      "local_path": "assets/products/ampoule/TEXAKON-1.webp",
+      "category": "products/ampoule",
+      "bytes": 8644,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/UROCEN-1.webp",
+      "local_path": "assets/products/ampoule/UROCEN-1.webp",
+      "category": "products/ampoule",
+      "bytes": 8216,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/VITACEN-1.webp",
+      "local_path": "assets/products/ampoule/VITACEN-1.webp",
+      "category": "products/ampoule",
+      "bytes": 8688,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/VITAKON-D2-1.webp",
+      "local_path": "assets/products/ampoule/VITAKON-D2-1.webp",
+      "category": "products/ampoule",
+      "bytes": 6066,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/VITAKON-D3-1.webp",
+      "local_path": "assets/products/ampoule/VITAKON-D3-1.webp",
+      "category": "products/ampoule",
+      "bytes": 9426,
+      "used_on_pages": [
+        "products",
+        "products__ampoule"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/bubblee-AquaClean.png",
+      "local_path": "assets/products/other/bubblee-AquaClean.png",
+      "category": "products/other",
+      "bytes": 834,
+      "used_on_pages": [
+        "about",
+        "blogs",
+        "blogs__challenges-in-pharma-manufacturing",
+        "blogs__facility-design-for-excellence-creating-spaces-that-inspire-innovation",
+        "blogs__the-role-of-gmp-good-manufacturing-practices",
+        "blogs__the-role-of-technology-in-pharmaceutical-manufacturing-a-game-changer",
+        "blogs__understanding-pharmaceutical-manufacturing",
+        "career",
+        "contact",
+        "events",
+        "faqs",
+        "home",
+        "infrastructure",
+        "inquiry",
+        "management",
+        "products",
+        "products__ampoule",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/AYNOX-40.webp",
+      "local_path": "assets/products/pfs/AYNOX-40.webp",
+      "category": "products/pfs",
+      "bytes": 8148,
+      "used_on_pages": [
+        "products",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/AYVISC-PFS.webp",
+      "local_path": "assets/products/pfs/AYVISC-PFS.webp",
+      "category": "products/pfs",
+      "bytes": 7486,
+      "used_on_pages": [
+        "products",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/COBAKON-AQ-PFS.webp",
+      "local_path": "assets/products/pfs/COBAKON-AQ-PFS.webp",
+      "category": "products/pfs",
+      "bytes": 8524,
+      "used_on_pages": [
+        "products",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/HYLUKON.webp",
+      "local_path": "assets/products/pfs/HYLUKON.webp",
+      "category": "products/pfs",
+      "bytes": 7386,
+      "used_on_pages": [
+        "products",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/MERHOTREXATE-INJECTION-USP.webp",
+      "local_path": "assets/products/pfs/MERHOTREXATE-INJECTION-USP.webp",
+      "category": "products/pfs",
+      "bytes": 6976,
+      "used_on_pages": [
+        "products",
+        "products__pfs"
+      ],
+      "status": "ok"
+    },
+    {
+      "url": "https://aykon.in/wp-content/uploads/Pre-filled-syringes-pfs.webp",
+      "local_path": "assets/products/pfs/Pre-filled-syringes-pfs.webp",
+      "category": "products/pfs",
+      "bytes": 3322,
+      "used_on_pages": [
+        "home"
+      ],
+      "status": "ok"
+    }
+  ]
+}

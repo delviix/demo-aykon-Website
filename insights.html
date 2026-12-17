@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insights &amp; Events | Aykon Biosciences Pvt. Ltd.</title>
+  <meta name="description" content="CPHI 2025 exhibition highlights and pharmaceutical manufacturing articles from Aykon Biosciences Pvt. Ltd." />
+  <link rel="icon" type="image/png" href="assets/brand/aykon-new-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <section style="padding-top: 18px;">
+      <div class="container">
+        <div class="page-hero-card story-hero-clear">
+          <img src="assets/facility-and-events/insights-banner.jpg?v=hd2" alt="Aykon Biosciences pharmaceutical exhibition booth and technical showcase" class="page-hero-bg" />
+          <div class="cutout-tr">
+            <a href="careers.html" class="pill-btn pill-btn-tint" style="padding:10px 18px; font-size:13.5px;">Careers Page &rarr;</a>
+          </div>
+          <div>
+            <div class="crumb-pill"><a href="index.html">Home</a> / Insights &amp; Events</div>
+            <h1>Events &amp; <span class="fw-light">Pharma</span> Insights.</h1>
+            <p>Global pharmaceutical exhibition highlights from CPHI 2025 and technical articles on GMP sterile manufacturing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CPHI 2025 Gallery -->
+    <section class="section-space" id="events">
+      <div class="container">
+        <div class="section-kicker-bar"><span class="section-kicker">Exhibitions</span></div>
+        <div class="section-head-split">
+          <h2>CPHI 2025 <span class="text-accent">Exhibition</span> Highlights.</h2>
+          <p>Showcasing our WHO-GMP Ampoule and PFS range at Booth 1A.L09.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="service-photo-card" style="min-height:330px; cursor:pointer;" onclick="window.location.href='exhibition-cphi-2025-booth-leadership.html'">
+            <img src="assets/facility-and-events/CPHI-2025.webp" alt="Aykon Biosciences directors at CPHI 2025 booth" />
+            <div class="cutout-tr"><a href="exhibition-cphi-2025-booth-leadership.html" class="circle-btn circle-btn-grad" onclick="event.stopPropagation();" aria-label="View Leadership at Booth 1A.L09 Details">&nearr;</a></div>
+            <div class="service-float-box" style="padding:16px 18px;">
+              <span class="service-tag">CPHI 2025</span>
+              <h4 style="font-size:17px;"><a href="exhibition-cphi-2025-booth-leadership.html" style="color:inherit; text-decoration:none;">Leadership at Booth 1A.L09</a></h4>
+            </div>
+          </article>
+
+          <article class="service-photo-card" style="min-height:330px; cursor:pointer;" onclick="window.location.href='exhibition-cphi-2025-export-dossier-showcase.html'">
+            <img src="assets/facility-and-events/CPHI-2025-2.webp" alt="CPHI 2025 exhibition showcase" />
+            <div class="cutout-tr"><a href="exhibition-cphi-2025-export-dossier-showcase.html" class="circle-btn circle-btn-grad" onclick="event.stopPropagation();" aria-label="View Export &amp; Dossier Showcase Details">&nearr;</a></div>
+            <div class="service-float-box" style="padding:16px 18px;">
+              <span class="service-tag">CPHI 2025</span>
+              <h4 style="font-size:17px;"><a href="exhibition-cphi-2025-export-dossier-showcase.html" style="color:inherit; text-decoration:none;">Export &amp; Dossier Showcase</a></h4>
+            </div>
+          </article>
+
+          <article class="service-photo-card" style="min-height:330px; cursor:pointer;" onclick="window.location.href='exhibition-cphi-2025-ampoule-pfs-lineup.html'">
+            <img src="assets/facility-and-events/CPHI-2025-3.webp" alt="CPHI 2025 injectable product display" />
+            <div class="cutout-tr"><a href="exhibition-cphi-2025-ampoule-pfs-lineup.html" class="circle-btn circle-btn-grad" onclick="event.stopPropagation();" aria-label="View Ampoule &amp; PFS Lineup Details">&nearr;</a></div>
+            <div class="service-float-box" style="padding:16px 18px;">
+              <span class="service-tag">CPHI 2025</span>
+              <h4 style="font-size:17px;"><a href="exhibition-cphi-2025-ampoule-pfs-lineup.html" style="color:inherit; text-decoration:none;">Ampoule &amp; PFS Lineup</a></h4>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blogs (Author Metadata Above Image) -->
+    <section class="section-space" id="blogs">
+      <div class="container">
+        <div class="section-kicker-bar"><span class="section-kicker">News &amp; Articles</span></div>
+        <div class="section-head-split">
+          <h2>Innovation In Focus <span class="text-accent">Stories From</span> Our Lab.</h2>
+          <p>Click any article below to read the full technical brief.</p>
+        </div>
+
+        <div class="grid-3" id="blogsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="js/site-data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const data = window.AYKON_DATA;
+
+      window.aykonRenderBlogCards("blogsGrid", data.blogs);
+    });
+  </script>
+</body>
+</html>

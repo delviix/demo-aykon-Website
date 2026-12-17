@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | Ampoules &amp; Pre-Filled Syringes — Aykon Biosciences</title>
+  <meta name="description" content="Explore Aykon Biosciences' two sterile injectable categories: Liquid Injectable Ampoules (118+4) and Pre-Filled Syringes / PFS (25+15)." />
+  <link rel="icon" type="image/png" href="assets/brand/aykon-new-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <section style="padding-top: 18px;">
+      <div class="container">
+        <div class="page-hero-card story-hero-clear">
+          <img src="assets/facility-and-events/products-banner.jpg?v=hd2" alt="Aykon Biosciences sterile ampoules and pre-filled syringes" class="page-hero-bg" />
+          <div class="cutout-tr">
+            <span style="font-size:13px; font-weight:700; color:var(--color-heading); padding:6px 14px; background:var(--color-orange-50); border:1px solid var(--color-orange-300); border-radius:100px;">162 Total Formulations</span>
+          </div>
+          <div>
+            <div class="crumb-pill"><a href="index.html">Home</a> / Products</div>
+            <h1>Sterile Injectable <span class="fw-light">Product</span> Categories.</h1>
+            <p>Select a dosage category below to explore full BP / USP / IH formulation lists, container volumes, and export dossiers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 Category Showcase Cards: AMPOULE & PFS -->
+    <section class="section-space-sm">
+      <div class="container">
+        <div class="section-kicker-bar"><span class="section-kicker">Dosage Forms</span></div>
+        <div class="section-head-split">
+          <h2>Choose <span class="text-accent">Your Injectable</span> Category.</h2>
+          <p>Dedicated WHO-GMP &amp; GLP production lines for Small Volume Parenteral Ampoules and Pre-Filled Syringes.</p>
+        </div>
+
+        <div class="grid-2 products-dosage-grid">
+          <!-- Category 1: AMPOULE -->
+          <article class="category-showcase-card">
+            <div class="category-stage">
+              <span class="category-badge-pill">0.5 ml &ndash; 10 ml</span>
+              <img src="assets/products/ampoule/home-ampoule-showcase.jpg" alt="Liquid Injectable Glass Ampoules — Aykon Biosciences" />
+            </div>
+            <div class="category-body">
+              <h3 style="font-size:22px; margin-bottom:8px;">AMPOULE &mdash; Liquid Injectables</h3>
+              <p style="margin:0 0 22px; font-size:15.5px; line-height:24px;">
+                Flame-sealed Type-I borosilicate glass ampoules engineered for aseptic and terminally sterilized injectables.
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:auto;">
+                <a href="products-ampoule.html" class="pill-btn pill-btn-grad">Explore Ampoule &rarr;</a>
+                <a href="assets/pdfs/Aykon-Biosciences-Pvt-Ltd-Product-List-Export-ampoule.pdf" target="_blank" rel="noopener" class="pill-btn pill-btn-outline">Export PDF</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Category 2: PFS -->
+          <article class="category-showcase-card">
+            <div class="category-stage">
+              <span class="category-badge-pill">0.2 ml &ndash; 10 ml</span>
+              <img src="assets/products/pfs/home-pfs-showcase.jpg" alt="Sterile Pre-Filled Syringes (PFS) — Aykon Biosciences" />
+            </div>
+            <div class="category-body">
+              <h3 style="font-size:22px; margin-bottom:8px;">PFS &ndash; Pre-Filled Syringes</h3>
+              <p style="margin:0 0 22px; font-size:15.5px; line-height:24px;">
+                Ready-to-administer single-step sterile syringes built for dosing precision and clinical safety.
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:auto;">
+                <a href="products-pfs.html" class="pill-btn pill-btn-grad">Explore PFS &rarr;</a>
+                <a href="assets/pdfs/Aykon-Biosciences-Pvt-Ltd-Product-List-Export-PFS.pdf" target="_blank" rel="noopener" class="pill-btn pill-btn-outline">Export PDF</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Commercial Packshots (2 Category Tabs: AMPOULE & PFS) -->
+    <section class="section-space">
+      <div class="container">
+        <div class="section-kicker-bar"><span class="section-kicker">Featured Packshots</span></div>
+        <div class="section-head-split" style="align-items:center;">
+          <h2>Commercial <span class="text-accent">Export</span> Brands.</h2>
+          <div class="pill-tabs" id="featuredPackTabs" role="tablist">
+            <button type="button" class="pill-tab active" data-pack="ampoule">AMPOULE</button>
+            <button type="button" class="pill-tab" data-pack="pfs">PFS &ndash; Pre-Filled Syringes</button>
+          </div>
+        </div>
+
+        <div class="packshot-grid" id="featuredPackshotsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="js/site-data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      if (window.aykonRenderPackshotsGrid) {
+        window.aykonRenderPackshotsGrid("featuredPackshotsGrid", "ampoule");
+      }
+      const tabs = document.querySelectorAll("#featuredPackTabs .pill-tab");
+      tabs.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          tabs.forEach((b) => b.classList.toggle("active", b === btn));
+          if (window.aykonRenderPackshotsGrid) {
+            window.aykonRenderPackshotsGrid("featuredPackshotsGrid", btn.dataset.pack);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

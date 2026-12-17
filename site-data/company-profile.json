@@ -1,0 +1,171 @@
+{
+  "company_name": "Aykon Biosciences Pvt. Ltd.",
+  "tagline": "Always There to Care...",
+  "hero_headlines": [
+    "Sterile Solutions, Seamless Delivery",
+    "Your Trusted Partner in Ampoule and PFS Production"
+  ],
+  "founded_year": 2021,
+  "commissioned_year": "Start of 2023",
+  "specialization": "Manufacturing of General Liquid Injectable (Small Volume Parenterals / SVP) drug products in Ampoules (0.5 ml to 10 ml) and Pre-Filled Syringes (PFS)",
+  "monthly_capacity": "5 million dosages per month",
+  "addresses": {
+    "registered_office": {
+      "address": "309, Arth Business Centre (ABC), Opp. Torrent Power, S.P. Ring Road, Nikol, Ahmedabad, Gujarat, INDIA \u2013 382350",
+      "google_maps_url": "https://maps.app.goo.gl/wsn8rFXHZv2YQ6vx7"
+    },
+    "manufacturing_facility": {
+      "address": "Survey No. 86/1/2/3, Village \u2013 Sarali, Ahmedabad \u2013 Indore Highway, Tal. Kathlal, Dist. Kheda, Gujarat, INDIA \u2013 387630",
+      "gps_coordinates_stated_on_about": "24.61510 \u00b0N, 72.99495 \u00b0E",
+      "google_maps_coordinates": {
+        "lat": 22.939543,
+        "lng": 72.946523
+      },
+      "google_maps_url": "https://www.google.com/maps?ll=22.939543,72.946523&z=14&t=m&hl=en&gl=IN&mapclient=embed&cid=7890933611003100044",
+      "plot_area_sqm": 5362,
+      "built_up_area_sqm": 1787.5,
+      "expansion_land_sqm": 5500,
+      "nearest_airport": "Ahmedabad International Airport",
+      "nearest_railway": "Ahmedabad Junction",
+      "sea_ports": [
+        "Kandla Port (~352 km)",
+        "Mundra Port (~410 km)",
+        "ICD Khodiyar, Ahmedabad (~60 km)"
+      ]
+    }
+  },
+  "contacts": {
+    "general_email": "info@aykon.in",
+    "departments": {
+      "purchase": "purchase@aykon.in",
+      "accounts": "account@aykon.in",
+      "exports": "exports@aykon.in",
+      "regulatory_affairs": "ra@aykon.in"
+    },
+    "directors_phones": [
+      {
+        "name": "Mr. Nisarg Panchal",
+        "phone": "+91 99786 42229",
+        "whatsapp": "https://wa.me/919978642229"
+      },
+      {
+        "name": "Mr. Hitesh Patel",
+        "phone": "+91 99090 86831"
+      },
+      {
+        "name": "Mr. Urvish Patel",
+        "phone": "+91 98986 39304"
+      }
+    ],
+    "factory_phone_from_pdf": "+91 8734802229"
+  },
+  "social_links": {
+    "website": "https://aykon.in/",
+    "linkedin": "https://www.linkedin.com/company/102037933/",
+    "youtube": "https://www.youtube.com/@AykonBiosciences",
+    "whatsapp": "https://wa.me/919978642229"
+  },
+  "management_team": [
+    {
+      "name": "Mr. Rajendra Panchal",
+      "role": "Director",
+      "qualification": "Diploma Civil Engineering",
+      "image": "assets/management/Mr.-Rajendra-Panchal.webp"
+    },
+    {
+      "name": "Mr. Nisarg Panchal",
+      "role": "Director & Founder",
+      "qualification": "M. Pharm",
+      "experience": "15+ Years",
+      "image": "assets/management/Image-2.webp"
+    },
+    {
+      "name": "Mr. Hitesh Patel",
+      "role": "Director",
+      "qualification": "B. Pharm, MBA",
+      "experience": "20+ Years",
+      "image": "assets/management/Image-1.webp"
+    },
+    {
+      "name": "Mr. Urvish Patel",
+      "role": "Director",
+      "qualification": "M. Pharm",
+      "experience": "15+ Years",
+      "image": "assets/management/Image-3.webp"
+    },
+    {
+      "name": "Mrs. Komal Nisarg Panchal",
+      "role": "Director",
+      "qualification": "MBA (Finance)",
+      "image": "assets/management/Mrs.-Komal-Panchal.webp"
+    }
+  ],
+  "accreditations": [
+    {
+      "name": "GMP",
+      "logo": "assets/certifications/gmp-logo.webp",
+      "certificate": "assets/certifications/gmp-certificate.webp"
+    },
+    {
+      "name": "WHO-GMP",
+      "logo": "assets/certifications/who-gmp-logo.webp",
+      "certificate": "assets/certifications/who-gmp-certificate-new.webp"
+    },
+    {
+      "name": "GLP",
+      "logo": "assets/certifications/glp-logo.webp",
+      "certificate": "assets/certifications/GLP-certificate.webp"
+    },
+    {
+      "name": "FDA / Form 28",
+      "logo": "assets/certifications/fda-logo.webp",
+      "certificate": "assets/certifications/form-28-certificate.webp"
+    }
+  ],
+  "countries_served": [
+    "Macedonia",
+    "Iraq",
+    "UAE",
+    "Turkey",
+    "Jamaica",
+    "Guyana",
+    "Kyrgyzstan",
+    "Mongolia",
+    "Turkmenistan",
+    "Ecuador",
+    "IVC"
+  ],
+  "countries_under_registration": [
+    "Macedonia",
+    "Peru",
+    "Thailand",
+    "Dominican Republic",
+    "Turkmenistan",
+    "Yemen",
+    "Asia Pacific",
+    "Middle East"
+  ],
+  "therapeutic_categories_from_brochure": [
+    "Beta-Blockers",
+    "Cardiac Drugs",
+    "Cosmetics",
+    "Electrolytes",
+    "Haemostatics",
+    "Muscle Relaxants",
+    "Vitamins",
+    "Anaesthetic",
+    "Analgesics",
+    "Analgesics (Opioid)",
+    "Antiasthmatic",
+    "Anti-Anginal Drugs",
+    "Antibiotics",
+    "Anticonvulsants",
+    "Antifungals",
+    "Antihypertensives",
+    "Antipsychotics",
+    "Antispasmodic",
+    "Antivirals",
+    "Sedatives",
+    "Ophthalmics"
+  ]
+}

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; B2B Inquiry | Aykon Biosciences</title>
+  <meta name="description" content="Contact Aykon Biosciences Pvt. Ltd. for sterile injectable export quotes, regulatory dossiers, and contract manufacturing." />
+  <link rel="icon" type="image/png" href="assets/brand/aykon-new-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <section style="padding-top: 18px;">
+      <div class="container">
+        <div class="page-hero-card story-hero-clear">
+          <img src="assets/facility-and-events/contact-banner.jpg?v=hd2" alt="Aykon Biosciences B2B export partnership and sample portfolio consultation" class="page-hero-bg" />
+          <div class="cutout-tr">
+            <a href="https://wa.me/919978642229" target="_blank" rel="noopener" class="pill-btn pill-btn-tint" style="padding:10px 20px; font-size:13.5px;">WhatsApp Desk</a>
+          </div>
+          <div>
+            <div class="crumb-pill"><a href="index.html">Home</a> / Contact</div>
+            <h1>Contact &amp; <span class="fw-light">Export</span> Inquiry.</h1>
+            <p>Reach our Export, Regulatory Affairs, Procurement, or Manufacturing teams directly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Departmental Cards -->
+    <section class="section-space-sm">
+      <div class="container">
+        <div class="grid-4">
+          <div class="tint-card" style="padding:24px;">
+            <span style="font-size:12px; font-weight:700; color:var(--color-primary); text-transform:uppercase;">Exports &amp; Tenders</span>
+            <h5 style="font-size:18px; margin:6px 0;"><a href="mailto:exports@aykon.in">exports@aykon.in</a></h5>
+          </div>
+          <div class="tint-card" style="padding:24px;">
+            <span style="font-size:12px; font-weight:700; color:var(--color-primary); text-transform:uppercase;">Regulatory (RA)</span>
+            <h5 style="font-size:18px; margin:6px 0;"><a href="mailto:ra@aykon.in">ra@aykon.in</a></h5>
+          </div>
+          <div class="tint-card" style="padding:24px;">
+            <span style="font-size:12px; font-weight:700; color:var(--color-primary); text-transform:uppercase;">Purchase</span>
+            <h5 style="font-size:18px; margin:6px 0;"><a href="mailto:purchase@aykon.in">purchase@aykon.in</a></h5>
+          </div>
+          <div class="tint-card" style="padding:24px;">
+            <span style="font-size:12px; font-weight:700; color:var(--color-primary); text-transform:uppercase;">General &amp; Accounts</span>
+            <h5 style="font-size:18px; margin:6px 0;"><a href="mailto:info@aykon.in">info@aykon.in</a></h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Photographic CTA Banner + Embedded White Inquiry Card -->
+    <section class="section-space-sm" id="inquiry-form">
+      <div class="container">
+        <div class="cta-photo-banner">
+          <img src="assets/pages-media/contact-page.jpg" alt="Contact Aykon Biosciences" />
+          <div class="cutout-br">
+            <a href="tel:+919978642229" class="pill-btn pill-btn-tint" style="padding:10px 20px; font-size:14px;">+91 99786 42229</a>
+          </div>
+
+          <div class="cta-form-card" style="max-width:740px;">
+            <h2>Contact Us <span class="text-accent">For Your</span> Export &amp; B2B Needs</h2>
+            <form onsubmit="handleContactSubmit(event)">
+              <div class="sr-only" aria-hidden="true">
+                <label for="contact_hp">Leave blank</label>
+                <input type="text" id="contact_hp" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="z-form-grid">
+                <input type="text" id="fName" class="z-input" placeholder="First Name *" required />
+                <input type="text" id="lName" class="z-input" placeholder="Last Name *" required />
+                <input type="text" id="company" class="z-input" placeholder="Company Name *" required />
+                <input type="text" id="desig" class="z-input" placeholder="Designation *" required />
+                <input type="tel" id="mobile" class="z-input" placeholder="Mobile / WhatsApp *" required />
+                <input type="email" id="email" class="z-input" placeholder="Work Email *" required />
+                <input type="text" id="country" class="z-input" placeholder="Country *" required />
+                <select id="type" class="z-input" aria-label="Inquiry Type">
+                  <option value="Export Distribution">Export Distribution &amp; Dossiers</option>
+                  <option value="Contract Manufacturing">Contract / Loan-License</option>
+                  <option value="Product Quote">Ampoule / PFS Quote</option>
+                  <option value="General">General Inquiry</option>
+                </select>
+                <textarea id="msg" class="z-input full" rows="4" placeholder="Required molecules, container size, and destination market *" required></textarea>
+              </div>
+
+              <div class="contact-form-actions" style="display:flex; gap:12px; flex-wrap:wrap; margin-top:18px;">
+                <button type="submit" class="pill-btn pill-btn-grad">Submit Now &rarr;</button>
+                <a href="https://wa.me/919978642229" target="_blank" rel="noopener" class="pill-btn pill-btn-tint">WhatsApp Export Desk</a>
+              </div>
+              <div class="alert-ok" id="contactStatus"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs Split -->
+    <section class="section-space">
+      <div class="container faq-split">
+        <div>
+          <div class="section-kicker-bar" style="margin-bottom:20px;">
+            <span class="section-kicker">FAQ</span>
+          </div>
+          <h2 style="font-size:clamp(1.9rem, 2.8vw, 2.5rem); margin-bottom:14px;">Frequently <span class="text-accent">Asked</span> Questions</h2>
+          <p style="margin:0 0 22px;">
+            <strong>Manufacturing Facility:</strong> Survey No. 86/1/2/3, Village Sarali, Tal. Kathlal, Dist. Kheda, Gujarat – 387630.<br /><br />
+            <strong>Registered Office:</strong> 309, Arth Business Centre (ABC), S.P. Ring Road, Nikol, Ahmedabad – 382350, INDIA.
+          </p>
+        </div>
+
+        <div class="faq-z-stack" id="faqMount"></div>
+      </div>
+    </section>
+
+    <!-- Map -->
+    <section class="section-space-sm">
+      <div class="container">
+        <div style="border-radius:var(--radius-lg); overflow:hidden; border:1px solid var(--color-border);">
+          <iframe id="mapFrame" title="Aykon Biosciences Facility Location Map" width="100%" height="380" style="border:0; display:block;" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="js/site-data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const data = window.AYKON_DATA;
+      document.getElementById("mapFrame").src = data.company.plantMapEmbed;
+
+      const product = new URLSearchParams(window.location.search).get("product");
+      if (product) {
+        document.getElementById("msg").value = `Inquiry regarding: ${product}. Please share export pricing, MOQ, and dossier availability.`;
+      }
+
+      document.getElementById("faqMount").innerHTML = data.faqs.map((f, i) => `
+        <div class="faq-z-item ${i === 0 ? "open" : ""}">
+          <button type="button" class="faq-z-btn" onclick="toggleFaq(this)">
+            <span>${f.q}</span>
+            <span>${i === 0 ? "\u2212" : "+"}</span>
+          </button>
+          <div class="faq-z-body">
+            <div class="faq-z-body-inner">${f.a}</div>
+          </div>
+        </div>
+      `).join("");
+    });
+
+    function toggleFaq(btn) {
+      const item = btn.closest(".faq-z-item");
+      const open = item.classList.contains("open");
+      document.querySelectorAll(".faq-z-item").forEach(el => {
+        el.classList.remove("open");
+        el.querySelector(".faq-z-btn span:last-child").textContent = "+";
+      });
+      if (!open) {
+        item.classList.add("open");
+        btn.querySelector(".faq-z-btn span:last-child").textContent = "\u2212";
+      }
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      if (document.getElementById("contact_hp").value) return;
+      const name = document.getElementById("fName").value.trim();
+      const company = document.getElementById("company").value.trim();
+      const status = document.getElementById("contactStatus");
+      status.textContent = `Thank you, ${name} (${company}). Your inquiry is ready for Aykon's Export & RA desk (exports@aykon.in).`;
+      status.classList.add("show");
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>

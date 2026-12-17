@@ -1,0 +1,31 @@
+{
+  "youtube_background_video": {
+    "page": "https://aykon.in/",
+    "youtube_id": "0gs6PDKHsI4",
+    "youtube_url": "https://www.youtube.com/watch?v=0gs6PDKHsI4",
+    "oembed": {
+      "title": "Aykon Biosciences Pvt Ltd",
+      "author_name": "Aykon Biosciences Pvt Ltd",
+      "author_url": "https://www.youtube.com/@AykonBiosciences",
+      "type": "video",
+      "height": 113,
+      "width": 200,
+      "version": "1.0",
+      "provider_name": "YouTube",
+      "provider_url": "https://www.youtube.com/",
+      "thumbnail_height": 360,
+      "thumbnail_width": 480,
+      "thumbnail_url": "https://i.ytimg.com/vi/0gs6PDKHsI4/hqdefault.jpg",
+      "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/0gs6PDKHsI4?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen title=\"Aykon Biosciences Pvt Ltd\"></iframe>"
+    }
+  },
+  "google_maps_embed": {
+    "page": "https://aykon.in/contact/",
+    "embed_url": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14697.16016988738!2d72.9465232!3d22.939543!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d0fa6808c00d113%3A0x6d823a4fae07bb8c!2sAykon%20Biosciences%20Pvt%20Ltd!5e0!3m2!1sen!2sin!4v1731663751412!5m2!1sen!2sin",
+    "maps_short_link": "https://maps.app.goo.gl/wsn8rFXHZv2YQ6vx7",
+    "coordinates": {
+      "lat": 22.939543,
+      "lng": 72.9465232
+    }
+  }
+}

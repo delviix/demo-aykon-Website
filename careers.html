@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers | Opportunities at Aykon Biosciences Pvt. Ltd.</title>
+  <meta name="description" content="Explore career opportunities in Quality Control, Quality Assurance, Sterile Production, and Regulatory Affairs at Aykon Biosciences in Kheda, Gujarat." />
+  <link rel="icon" type="image/png" href="assets/brand/aykon-new-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <section style="padding-top: 18px;">
+      <div class="container">
+        <div class="page-hero-card story-hero-clear">
+          <img src="assets/facility-and-events/careers-banner.jpg?v=hd2" alt="Aykon Biosciences modern R&amp;D and GLP quality control laboratory team" class="page-hero-bg" />
+          <div class="cutout-tr">
+            <span style="font-size:13px; font-weight:700; color:var(--color-heading); padding:6px 14px; background:var(--color-orange-50); border:1px solid var(--color-orange-300); border-radius:100px;">Kathlal, Gujarat &bull; 8 Open Positions</span>
+          </div>
+          <div>
+            <div class="crumb-pill"><a href="index.html">Home</a> / Careers</div>
+            <h1>Careers <span class="fw-light">at Aykon</span> Biosciences.</h1>
+            <p>Build a rewarding career in WHO-GMP sterile injectable manufacturing across Quality Control, Quality Assurance, Production, and Regulatory Affairs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Aykon Culture Highlights -->
+    <section class="section-space-sm">
+      <div class="container">
+        <div class="section-kicker-bar"><span class="section-kicker">Why Join Aykon</span></div>
+        <div class="section-head-split">
+          <h2>A Culture Built On <span class="text-accent">Growth &amp; Excellence.</span></h2>
+          <p>Structured mentorship, cross-functional sterile training, and long-term career pathways.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="tint-card">
+            <div class="hex-badge hex-badge-tint" style="margin-bottom:18px;">
+              <img src="assets/icons-and-ui/Opportunity-for-Growth.webp" alt="Opportunity for Growth" style="width:28px;height:28px;" />
+            </div>
+            <h5>Opportunity for Growth</h5>
+            <p style="margin:6px 0 0;">Mentorship programs, structured career path planning, and hands-on parenteral manufacturing exposure.</p>
+          </div>
+          <div class="tint-card">
+            <div class="hex-badge hex-badge-tint" style="margin-bottom:18px;">
+              <img src="assets/icons-and-ui/Commitment-to-Excellence.webp" alt="Commitment to Excellence" style="width:28px;height:28px;" />
+            </div>
+            <h5>Commitment to Excellence</h5>
+            <p style="margin:6px 0 0;">Work inside WHO-GMP, GLP, and FDA Form-28 compliant cleanrooms and laboratories.</p>
+          </div>
+          <div class="tint-card">
+            <div class="hex-badge hex-badge-yellow" style="margin-bottom:18px;">
+              <img src="assets/icons-and-ui/Collaborative-Environment.webp" alt="Collaborative Environment" style="width:28px;height:28px;" />
+            </div>
+            <h5>Collaborative Environment</h5>
+            <p style="margin:6px 0 0;">Cross-functional teamwork across F&amp;D, QC, QA, Production, and Export Regulatory Affairs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Openings & Application Form -->
+    <section class="section-space" id="openings">
+      <div class="container">
+        <div class="section-kicker-bar"><span class="section-kicker">Current Opportunities</span></div>
+        <div class="section-head-split">
+          <h2>Open Positions <span class="text-accent">In Sterile</span> Pharma.</h2>
+          <p>Select a department below to apply directly with your resume.</p>
+        </div>
+
+        <div class="grid-2" id="careersGrid" style="margin-bottom:52px;"></div>
+
+        <div class="tint-card" id="careerFormBox" style="padding:40px; max-width:840px; background:var(--color-section);">
+          <h4 style="font-size:26px; margin-bottom:8px;">Apply For <span class="text-accent">A Position</span></h4>
+          <p style="margin:0 0 24px;">Submit your details and resume for review by our HR &amp; Operations desk.</p>
+          <form id="careerForm" onsubmit="handleCareerSubmit(event)">
+            <div class="sr-only" aria-hidden="true">
+              <label for="career_hp">Leave blank</label>
+              <input type="text" id="career_hp" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="z-form-grid">
+              <input type="text" id="cFirst" class="z-input" placeholder="First Name *" required />
+              <input type="text" id="cLast" class="z-input" placeholder="Last Name *" required />
+              <input type="tel" id="cPhone" class="z-input" placeholder="Phone No. *" required />
+              <input type="email" id="cEmail" class="z-input" placeholder="Email Address *" required />
+              <select id="cRole" class="z-input" required aria-label="Position">
+                <option value="Quality Control (QC)">Quality Control (QC)</option>
+                <option value="Quality Assurance (QA)">Quality Assurance (QA)</option>
+                <option value="Production (Ampoule & PFS)">Production (Ampoule &amp; PFS)</option>
+                <option value="Regulatory Affairs (RA)">Regulatory Affairs (RA)</option>
+              </select>
+              <input type="file" id="cResume" class="z-input" accept=".pdf,.doc,.docx" required aria-label="Upload Resume" />
+              <textarea id="cNote" class="z-input full" rows="3" placeholder="Briefly share your pharma injectable experience..."></textarea>
+            </div>
+            <button type="submit" class="pill-btn pill-btn-grad" style="margin-top:18px;">Submit Application &rarr;</button>
+            <div class="alert-ok" id="careerStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="js/site-data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("careersGrid").innerHTML = window.AYKON_DATA.careers.map(job => `
+        <article class="outline-card career-card">
+          <img src="${job.img}" alt="${job.title}" />
+          <div>
+            <h5 style="font-size:19px; margin-bottom:4px;">${job.title}</h5>
+            <div style="font-size:13px; font-weight:700; color:var(--color-primary); margin-bottom:6px;">
+              Vacancies: ${job.vacancies} &bull; Exp: ${job.exp} &bull; ${job.location}
+            </div>
+            <p style="margin:0 0 12px; font-size:14.5px;">${job.desc}</p>
+            <button type="button" onclick="applyRole('${job.title}')" class="pill-btn pill-btn-tint" style="padding:8px 18px; font-size:13.5px;">Apply Now &rarr;</button>
+          </div>
+        </article>
+      `).join("");
+    });
+
+    function applyRole(roleTitle) {
+      document.getElementById("cRole").value = roleTitle;
+      document.getElementById("careerFormBox").scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => document.getElementById("cFirst").focus(), 400);
+    }
+
+    function handleCareerSubmit(e) {
+      e.preventDefault();
+      if (document.getElementById("career_hp").value) return;
+      const name = document.getElementById("cFirst").value.trim();
+      const role = document.getElementById("cRole").value;
+      const status = document.getElementById("careerStatus");
+      status.textContent = `Thank you, ${name}. Your application for ${role} has been recorded for HR review (info@aykon.in).`;
+      status.classList.add("show");
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
